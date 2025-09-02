@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شرایط و ضوابط | مزون روپا</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* استایل‌های اختصاصی برای صفحه شرایط و ضوابط */
+        html[dir="rtl"] {
+            direction: rtl;
+            text-align: right;
+        }
+        
+        html[dir="rtl"] .container {
+            direction: rtl;
+        }
+        
+        .terms-section {
+            padding: 60px 0;
+            line-height: 1.8;
+            background-color: #F9F9F9;
+        }
+        
+        .terms-section .container {
+            max-width: 800px;
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .terms-section h1 {
+            font-size: 2.2rem;
+            color: #333;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #98FF98;
+            font-family: 'Cormorant Garamond', serif;
+        }
+        
+        .terms-section h2 {
+            font-size: 1.8rem;
+            color: #333;
+            margin: 30px 0 15px;
+            font-family: 'Cormorant Garamond', serif;
+        }
+        
+        .terms-section p {
+            margin-bottom: 20px;
+            color: #666;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .terms-section ul {
+            margin: 20px 0;
+            padding-right: 20px;
+        }
+        
+        .terms-section ul li {
+            margin-bottom: 10px;
+            position: relative;
+            padding-right: 20px;
+            font-family: 'Poppins', sans-serif;
+            color: #666;
+        }
+        
+        .terms-section ul li::before {
+            content: "•";
+            color: #98FF98;
+            font-size: 1.5rem;
+            position: absolute;
+            right: 0;
+            top: -3px;
+        }
+        
+        /* پری‌لودر */
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #FFFFFF;
+            z-index: 9999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: opacity 0.5s ease;
+        }
+        
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 5px solid #F9F9F9;
+            border-top: 5px solid #98FF98;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* بهبودهای ظاهری فوتر */
+        .main-footer {
+            background-color: #333;
+            color: #f0f0f0;
+            padding: 60px 0 20px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-section h4 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: white;
+            font-family: 'Cormorant Garamond', serif;
+        }
+        
+        .footer-section p, .footer-section a {
+            color: #ccc;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .footer-section a:hover {
+            color: #98FF98;
+        }
+        
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+        
+        .social-links a {
+            margin-left: 15px;
+            font-size: 1.5rem;
+            color: #ccc;
+            transition: color 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            color: #98FF98;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #444;
+            font-size: 0.9rem;
+            color: #aaa;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        /* رسپانسیو */
+        @media (max-width: 768px) {
+            .terms-section .container {
+                padding: 30px 20px;
+            }
+            
+            .terms-section h1 {
+                font-size: 1.8rem;
+            }
+            
+            .terms-section h2 {
+                font-size: 1.5rem;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="preloader"><div class="spinner"></div></div>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo" title="بازگشت به صفحه اصلی مزون روپا">مزون <span>روپا</span></a>
+                  <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">خانه</a></li>
+                    <li><a href="about.html">درباره ما</a></li>
+                    <li><a href="portfolio.html" >نمونه‌کارها</a></li>
+                    <li><a href="measurement-guide.html" >راهنمای اندازه‌گیری</a></li>
+                    <li><a href="order-process.html">فرآیند سفارش</a></li>
+                    <li><a href="faq.html"> سوالات متداول</a></li>
+                    <li><a href="contact.html">تماس با ما</a></li>
+                        <li><a href="terms.html"class="active">  شرایط و ضوابط</a></li>
+                    <li><a href="blog.html">بلاگ</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" aria-label="باز کردن منو"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>شرایط و ضوابط</h1>
+                <p>قوانین و مقررات استفاده از خدمات مزون روپا</p>
+            </div>
+        </section>
+
+        <section class="terms-section">
+            <div class="container">
+                <article>
+                 <ul> <li>با توجه به شخصی‌دوزی بودن تمامی محصولات، مشتری موظف است پارچه مورد نظر را خود تهیه کرده و به مزون تحویل دهد.</li> <li>هزینه طراحی و دوخت بر اساس مدل، پیچیدگی کار و زمان مورد نیاز محاسبه می‌شود.</li> <li>پس از تأیید طرح و برآورد هزینه، ۵۰٪ مبلغ به عنوان پیش‌پرداخت دریافت شده و مابقی پس از اتمام کار و قبل از ارسال دریافت می‌شود.</li> </ul>
+                    <ul> <li>مشتریان می‌توانند از فروشگاه‌های معتبر پارچه فروشی آنلاین یا حضوری پارچه مورد نظر خود را تهیه کنند.</li> <li>در صورت نیاز، می‌توانید از طریق پیج اینستاگرام ما با فروشگاه‌های معتبر پارچه فروشی آشنا شوید.</li> <li>ارسال پارچه به آدرس مزون بر عهده مشتری است. لطفاً از بسته‌بندی مناسب و ارسال با سیستم‌های مطمئن پستی اطمینان حاصل کنید.</li> <li>پس از دریافت پارچه، وضعیت آن از نظر کیفیت و مقدار مورد نیاز بررسی شده و در صورت وجود هرگونه مشکل، با مشتری تماس گرفته خواهد شد.</li> </ul>
+              <ul> <li>به دلیل شخصی‌سازی و زمان‌بر بودن فرآیند طراحی و دوخت، حداقل زمان مورد نیاز برای تحویل پروژه ۲ ماه پس از دریافت پارچه و پیش‌پرداخت می‌باشد.</li> <li>ثبت سفارش تنها پس از دریافت پارچه و پیش‌پرداخت نهایی شده و در نوبت کار قرار می‌گیرد.</li> <li>در صورت تأخیر در ارسال پارچه، زمان تحویل نهایی متناسب با آن تغییر خواهد کرد.</li> </ul>
+            <ul> <li>مزون روپا به مشتریان در سراسر ایران و خارج از کشور خدمات ارائه می‌دهد.</li> <li>هزینه ارسال محصول نهایی بر عهده مشتری است و با توجه به مقصد و روش ارسال محاسبه می‌شود.</li> <li>پس از آماده‌سازی محصول، تصاویری برای تأیید نهایی برای مشتری ارسال شده و سپس ارسال انجام می‌شود.</li> </ul>   
+            </article>
+            </div>
+        </section>
+    </main>
+
+   <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>درباره مزون روپا</h4>
+                    <p>مزون روپا با بیش از ۲۵ سال سابقه در طراحی و دوخت لباس سفارشی زنانه، مفتخر است با بهره‌گیری از بهترین طراحان و خیاطان، لباس‌هایی منحصر به فرد و با کیفیت برای شما عزیزان تولید کند.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>دسترسی سریع</h4>
+                    <ul>
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="portfolio.html">نمونه‌کارها</a></li>
+                        <li><a href="measurement-guide.html">راهنمای اندازه‌گیری</a></li>
+                        <li><a href="faq.html">سوالات متداول</a></li>
+                        <li><a href="terms.html">شرایط و ضوابط</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>پشتیبانی</h4>
+                    <ul>
+                        <li><a href="order-process.html">فرآیند سفارش و رزرو</a></li>
+                        <li><a href="contact.html">تماس با ما</a></li>
+                        <li><a href="https://t.me/M_laleh">پشتیبانی تلگرام</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© ۱۴۰۴ تمام حقوق برای مزون روپا محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // اسکریپت پری‌لودر
+        window.addEventListener('load', function() {
+            const preloader = document.getElementById('preloader');
+            setTimeout(function() {
+                preloader.style.opacity = '0';
+                setTimeout(function() {
+                    preloader.style.display = 'none';
+                }, 500);
+            }, 1000);
+        });
+    </script>
+</body>
+</html>

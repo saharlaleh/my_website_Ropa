@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="بلاگ تخصصی مزون روپا - جدیدترین مقالات در زمینه طراحی و دوخت لباس سفارشی زنانه">
+    <meta name="keywords" content="مزون روپا, طراحی لباس, دوخت سفارشی, لباس زنانه, ترندهای مد">
+    <title>بلاگ مزون روپا | طراحی و دوخت لباس سفارشی زنانه</title>
+    
+    <!-- فونت‌های گوگل -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- آیکون‌های فونت آوسام -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #98FF98;
+            --text-color: #333;
+            --light-text-color: #666;
+            --background-color: #FFFFFF;
+            --light-gray-bg: #F9F9F9;
+            --border-color: #EAEAEA;
+            --header-font: 'Cormorant Garamond', serif;
+            --body-font: 'Poppins', sans-serif;
+            --box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            --transition: all 0.3s ease;
+        }
+        
+        /* ریست استایل‌ها */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: var(--body-font);
+            color: var(--text-color);
+            background-color: var(--background-color);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            scroll-behavior: smooth;
+        }
+        
+        /* هدر صفحه */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), rgba(152, 255, 152, 0.8));
+            color: var(--text-color);
+            padding: 3rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') center/cover;
+            opacity: 0.1;
+            z-index: 0;
+        }
+        
+        header .container {
+            position: relative;
+            z-index: 1;
+        }
+        
+        header h1 {
+            font-family: var(--header-font);
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+            color: var(--text-color);
+        }
+        
+        /* ناوبری */
+        .main-nav {
+            background-color: var(--background-color);
+            border-bottom: 1px solid var(--border-color);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .logo a {
+            font-family: var(--header-font);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--text-color);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+        
+        .nav-links a {
+            font-size: 1rem;
+            padding-bottom: 5px;
+            border-bottom: 2px solid transparent;
+            transition: var(--transition);
+        }
+        
+        .nav-links a:hover, .nav-links a.active {
+            border-bottom-color: var(--primary-color);
+        }
+        
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            font-size: 1.5rem;
+        }
+        
+        /* کانتینر اصلی */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* سیستم جستجو */
+        .search-container {
+            margin: 2rem 0;
+            position: relative;
+        }
+        
+        .search-container input {
+            width: 100%;
+            padding: 12px 20px;
+            border: 1px solid var(--border-color);
+            border-radius: 30px;
+            font-size: 1rem;
+            transition: var(--transition);
+            padding-right: 50px;
+        }
+        
+        .search-container input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(152, 255, 152, 0.3);
+        }
+        
+        .search-container button {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: var(--primary-color);
+            cursor: pointer;
+        }
+        
+        /* بخش مقالات */
+        .blog-posts {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        /* کارت مقاله */
+        .post-card {
+            background-color: var(--background-color);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .post-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .post-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background-color: var(--primary-color);
+            color: var(--text-color);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            z-index: 2;
+        }
+        
+        .post-image-container {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .post-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .post-card:hover .post-image {
+            transform: scale(1.03);
+        }
+        
+        .post-content {
+            padding: 1.5rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .post-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85rem;
+            color: var(--light-text-color);
+            margin-bottom: 1rem;
+        }
+        
+        .post-title {
+            font-family: var(--header-font);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-color);
+            line-height: 1.4;
+            font-weight: 600;
+        }
+        
+        .post-excerpt {
+            color: var(--light-text-color);
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+            flex: 1;
+        }
+        
+        .post-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .post-tag {
+            background-color: rgba(152, 255, 152, 0.2);
+            color: var(--text-color);
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.75rem;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--primary-color);
+            color: var(--text-color);
+            padding: 10px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            cursor: pointer;
+            border: 2px solid var(--primary-color);
+        }
+        
+        .btn:hover {
+            background-color: transparent;
+            color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+        
+        /* متن کامل مقاله */
+        .full-article {
+            display: none;
+            padding: 2rem;
+            background-color: var(--light-gray-bg);
+            color: var(--text-color);
+            font-size: 0.95rem;
+            line-height: 1.8;
+            border-top: 1px solid var(--border-color);
+        }
+        
+        .full-article.show {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .full-article h3 {
+            font-family: var(--header-font);
+            color: var(--text-color);
+            margin: 1.5rem 0 1rem;
+            font-size: 1.5rem;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .full-article h3::after {
+            content: "";
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            width: 60px;
+            height: 3px;
+            background-color: var(--primary-color);
+        }
+        
+        .full-article h4 {
+            color: var(--text-color);
+            margin: 1.2rem 0 0.8rem;
+            font-size: 1.2rem;
+            font-family: var(--header-font);
+        }
+        
+        .full-article p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+        
+        .full-article ul, .full-article ol {
+            margin: 1rem 0;
+            padding-right: 1.5rem;
+        }
+        
+        .full-article li {
+            margin-bottom: 0.8rem;
+            position: relative;
+            padding-right: 1rem;
+        }
+        
+        .full-article li::before {
+            content: "•";
+            color: var(--primary-color);
+            position: absolute;
+            right: 0;
+        }
+        
+        /* دکمه بستن مقاله */
+        .close-article {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 2rem;
+            color: var(--primary-color);
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: var(--transition);
+            padding: 8px 20px;
+            border-radius: 20px;
+            border: 1px solid var(--primary-color);
+            width: fit-content;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .close-article:hover {
+            background-color: rgba(152, 255, 152, 0.1);
+        }
+        
+        /* سیستم امتیازدهی */
+        .rating-system {
+            display: flex;
+            align-items: center;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px dashed var(--border-color);
+        }
+        
+        .rating-title {
+            margin-left: 1rem;
+            font-size: 0.9rem;
+            color: var(--light-text-color);
+        }
+        
+        .rating-stars {
+            display: flex;
+            direction: ltr;
+        }
+        
+        .rating-star {
+            color: #ddd;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1.2rem;
+        }
+        
+        .rating-star:hover, 
+        .rating-star.active {
+            color: #ffc107;
+        }
+        
+        /* فوتر */
+        footer {
+            background-color: var(--text-color);
+            color: #f0f0f0;
+            padding: 3rem 0 1rem;
+            margin-top: 3rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-section h4 {
+            font-family: var(--header-font);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+        
+        .footer-section p, .footer-section a {
+            color: #ccc;
+        }
+        
+        .footer-section a:hover {
+            color: var(--primary-color);
+        }
+        
+        .footer-section ul li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            transition: var(--transition);
+        }
+        
+        .social-links a:hover {
+            background-color: var(--primary-color);
+            color: var(--text-color);
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid #444;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+        
+        /* ریسپانسیو */
+        @media (max-width: 992px) {
+            header h1 {
+                font-size: 2.5rem;
+            }
+            
+            .blog-posts {
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 70%;
+                height: 100vh;
+                background-color: var(--background-color);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                transition: right 0.4s ease;
+                box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+                gap: 2rem;
+            }
+            
+            .nav-links.active {
+                right: 0;
+            }
+            
+            .hamburger {
+                display: block;
+                z-index: 1001;
+            }
+            
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            header p {
+                font-size: 1rem;
+                padding: 0 1rem;
+            }
+            
+            .post-image-container {
+                height: 200px;
+            }
+            
+            .full-article {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مزون روپا | طراحی و دوخت سفارشی لباس زنانه</title>
+    <meta name="description" content="مزون روپا، مرکز تخصصی طراحی و دوخت سفارشی لباس عروس و مجلسی. هنر، ظرافت و تجمل در هر دوخت برای لحظات خاص شما.">
+    <meta property="og:title" content="مزون روپا | طراحی و دوخت سفارشی لباس زنانه">
+    <meta property="og:description" content="طراحی و دوخت سفارشی لباس عروس و مجلسی با کیفیت عالی و قیمت مناسب">
+    <meta property="og:image" content="https://example.com/images/logo.jpg">
+    <meta property="og:url" content="https://example.com">
+    <meta name="keywords" content="مزون, لباس عروس, دوخت سفارشی, لباس مجلسی, مزون روپا">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Add to head section -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css/style.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ClothingStore",
+      "name": "مزون روپا",
+      "description": "طراحی و دوخت سفارشی لباس عروس، مجلسی و مانتوهای لوکس.",
+      "url": "https://www.example.com",
+      "telephone": "+982112345678",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "خیابان شریعتی، بالاتر از پل رومی، پلاک ۱۲۳",
+        "addressLocality": "تهران",
+        "addressCountry": "IR"
+      },
+      "openingHours": "Sa-We 10:00-18:00"
+    }
+    </script>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" title="بازگشت به صفحه اصلی مزون روپا">
+                    <span class="logo-text">مزون روپا</span>
+                    <span class="logo-icon"><i class="fas fa-ribbon"></i></span>
+                </a>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">خانه</a></li>
+                    <li><a href="about.html">درباره ما</a></li>
+                    <li><a href="portfolio.html">نمونه‌کارها</a></li>
+                
+                    <li><a href="measurement-guide.html">راهنمای اندازه‌گیری</a></li>
+                    <li><a href="order-process.html">فرآیند سفارش</a></li>
+                    <li><a href="contact.html">تماس با ما</a></li>
+                    <li><a href="blog.html" class = "active">  بلاگ</a></li>
+                </ul>
+            </nav>
+            
+        
+                <button class="hamburger" aria-label="منوی موبایل">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- هدر صفحه -->
+    <header>
+        <div class="container">
+            <h1>بلاگ مزون روپا</h1>
+            <p>آخرین مقالات، ترندها و راهنمای طراحی لباس سفارشی زنانه از کارشناسان مزون روپا</p>
+        </div>
+    </header>
+    
+    <!-- محتوای اصلی -->
+    <main class="container">
+      
+        
+        <section class="blog-posts" id="postsContainer">
+            <!-- مقاله اول -->
+            <article class="post-card" id="post1" data-category="trends">
+                <span class="post-badge">ترندهای مد</span>
+                <div class="post-image-container">
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" 
+                         alt="ترندهای طراحی لباس زنانه" 
+                         class="post-image"
+                         loading="lazy">
+                </div>
+                <div class="post-content">
+                    <div class="post-meta">
+                        <span><i class="far fa-calendar-alt"></i> 15 مرداد 1404</span>
+                        <span><i class="far fa-eye"></i> 1,245 بازدید</span>
+                    </div>
+                    <h2 class="post-title">ترندهای طراحی لباس زنانه در سال 2025</h2>
+                    <p class="post-excerpt">
+                        در این مقاله به بررسی جامع جدیدترین ترندهای طراحی لباس زنانه در سال 2025 می‌پردازیم. از رنگ‌های پاستلی تا طرح‌های هندسی و آستین‌های حجم‌دار، همه آنچه برای انتخاب لباس‌های امسال نیاز دارید.
+                    </p>
+                    <div class="post-tags">
+                        <span class="post-tag">مد 2025</span>
+                        <span class="post-tag">رنگ‌های فصل</span>
+                        <span class="post-tag">طراحی لباس</span>
+                    </div>
+                    <button class="btn" onclick="blog.showFullArticle('post1')">
+                        <i class="fas fa-book-open"></i> ادامه مطلب
+                    </button>
+                </div>
+                
+                <div class="full-article" id="fullArticle1">
+                    <h3>ترندهای برتر طراحی لباس زنانه در سال 2025</h3>
+                    <p>سال 202۵ با خود مجموعه‌ای از ترندهای جذاب و نوآورانه در دنیای مد به ارمغان آورده است. در مزون روپا، ما همواره به دنبال ارائه جدیدترین و شیک‌ترین طرح‌ها به مشتریان عزیزمان هستیم. در این مقاله به بررسی کامل این ترندها می‌پردازیم.</p>
+                    
+                    <h4>۱. رنگ‌های پاستلی با ترکیب متالیک</h4>
+                    <p>ترکیب رنگ‌های ملایم پاستلی با تکه‌های متالیک یکی از ترندهای اصلی امسال است. این ترکیب هم ظرافت دارد و هم جلوه‌ای مدرن به لباس می‌بخشد. رنگ‌های مرواریدی و سایه‌های صورتی یخی به همراه طلا و نقره، ترکیبی رویایی ایجاد کرده‌اند.</p>
+                    
+                    <h4>۲. طرح‌های هندسی نامتقارن</h4>
+                    <p>طرح‌های هندسی نامتقارن که در برش لباس و همچنین چاپ پارچه استفاده می‌شوند، بسیار پرطرفدار شده‌اند. این طرح‌ها به لباس حالتی هنری و منحصر به فرد می‌دهند. برش‌های مورب و خطوط زاویه‌دار به خصوص برای لباس‌های مجلسی شبانه بسیار مناسب هستند.</p>
+                    
+                    <h4>۳. آستین‌های حجم‌دار و ساختار یافته</h4>
+                    <p>آستین‌های پفی و حجم‌دار بازگشته‌اند. این سبک از آستین‌ها به خصوص برای لباس‌های مجلسی بسیار مناسب هستند و ظاهری شاهانه به فرد می‌دهند. آستین‌های بالونی، آستین‌های زنبوری و آستین‌های ساختار یافته با سیم از محبوب‌ترین مدل‌ها هستند.</p>
+                    
+                    <h4>۴. پارچه‌های شفاف و لایه‌ای</h4>
+                    <p>استفاده از پارچه‌های شفاف مانند ارگانزا و تور در ترکیب با لایه‌های مات، جلوه‌ای زنانه و مدرن ایجاد می‌کند. این تکنیک به خصوص برای لباس‌های عصرانه و مهمانی‌های رسمی بسیار مناسب است.</p>
+                    
+                    <h4>۵. کمربندهای پهن و ساختار یافته</h4>
+                    <p>کمربندهای پهن که خط کمر را مشخص می‌کنند، یکی از ترندهای اصلی امسال هستند. این کمربندها هم جنبه تزیینی دارند و هم به ساختار لباس کمک می‌کنند.</p>
+                    
+                    <h3>چگونه این ترندها را در لباس‌های خود بگنجانیم؟</h3>
+                    <p>برای استفاده از این ترندها در لباس‌های روزمره یا مجلسی، این نکات را در نظر بگیرید:</p>
+                    <ul>
+                        <li>ترندها را با سلیقه شخصی خود ترکیب کنید</li>
+                        <li>برای شروع از یک المان ترند در هر لباس استفاده کنید</li>
+                        <li>با توجه به فرم بدن خود ترندها را انتخاب کنید</li>
+                        <li>از مشاوره رایگان طراحان مزون روپا استفاده نمایید</li>
+                    </ul>
+                    
+                    <!-- سیستم امتیازدهی -->
+                    <div class="rating-system">
+                        <div class="rating-title">امتیاز به این مقاله:</div>
+                        <div class="rating-stars">
+                            <span class="rating-star" data-rating="1">★</span>
+                            <span class="rating-star" data-rating="2">★</span>
+                            <span class="rating-star" data-rating="3">★</span>
+                            <span class="rating-star" data-rating="4">★</span>
+                            <span class="rating-star" data-rating="5">★</span>
+                        </div>
+                    </div>
+                    
+                    <button class="close-article" onclick="blog.hideFullArticle('post1')">
+                        <i class="fas fa-times"></i> بستن مقاله
+                    </button>
+                </div>
+            </article>
+            
+            <!-- مقاله دوم -->
+            <article class="post-card" id="post2" data-category="design">
+                <span class="post-badge">طراحی لباس</span>
+                <div class="post-image-container">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" 
+                         alt="لباس مهمانی شبانه" 
+                         class="post-image"
+                         loading="lazy">
+                </div>
+                <div class="post-content">
+                    <div class="post-meta">
+                        <span><i class="far fa-calendar-alt"></i> 5 مرداد 1404</span>
+                        <span><i class="far fa-eye"></i> 892 بازدید</span>
+                    </div>
+                    <h2 class="post-title">چطور یک لباس خاص برای مهمانی شبانه سفارش بدهیم؟</h2>
+                    <p class="post-excerpt">
+                        راهنمای جامع برای سفارش لباس مجلسی خاص و منحصر به فرد. در این مقاله یاد می‌گیرید چگونه با مزون روپا همکاری کنید تا لباس رویایی‌تان را طراحی و دوخت کنیم.
+                    </p>
+                    <div class="post-tags">
+                        <span class="post-tag">سفارش لباس</span>
+                        <span class="post-tag">مجلسی</span>
+                        <span class="post-tag">طراحی سفارشی</span>
+                    </div>
+                    <button class="btn" onclick="blog.showFullArticle('post2')">
+                        <i class="fas fa-book-open"></i> ادامه مطلب
+                    </button>
+                </div>
+                
+                <div class="full-article" id="fullArticle2">
+                    <h3>راهنمای کامل سفارش لباس خاص در مزون روپا</h3>
+                    <p>سفارش لباس مجلسی خاص نیاز به برنامه‌ریزی دقیق و همکاری نزدیک با طراح دارد. در مزون روپا، ما این فرآیند را تا حد ممکن ساده و لذت‌بخش کرده‌ایم. در اینجا مراحل کامل سفارش لباس خاص را بررسی می‌کنیم.</p>
+                    
+                    <h4>۱. مشاوره اولیه و تعیین نیازها</h4>
+                    <p>اولین قدم تعیین وقت مشاوره است. در این جلسه که حدود ۱ ساعت طول می‌کشد، درباره موارد زیر صحبت می‌کنیم:</p>
+                    <ul>
+                        <li>نوع مراسم و سطح رسمیت آن</li>
+                        <li>سلیقه شخصی و سبک مورد نظر شما</li>
+                        <li>رنگ‌های مورد علاقه و تناسب آن با پوست شما</li>
+                        <li>بودجه و زمانبندی مورد نظر</li>
+                        <li>ویژگی‌های خاص بدن که باید در طراحی لحاظ شود</li>
+                    </ul>
+                    
+                    <h4>۲. طراحی اولیه و ارائه طرح‌ها</h4>
+                    <p>پس از مشاوره، طراحان ما در مدت ۳-۵ روز کاری، ۲-۳ طرح اولیه بر اساس صحبت‌های شما آماده می‌کنند. این طرح‌ها می‌توانند ترکیبی از:</p>
+                    <ul>
+                        <li>ایده‌های شما</li>
+                        <li>پیشنهادات حرفه‌ای ما با توجه به فرم بدن شما</li>
+                        <li>ترندهای روز دنیا</li>
+                        <li>سنت‌های ایرانی در طراحی لباس</li>
+                    </ul>
+                    
+                    <h4>۳. انتخاب پارچه و تزیینات</h4>
+                    <p>ما مجموعه‌ای از بهترین پارچه‌های ایرانی و خارجی را برای شما آماده کرده‌ایم. در این مرحله:</p>
+                    <ul>
+                        <li>نمونه‌های پارچه را لمس و بررسی می‌کنید</li>
+                        <li>رنگ‌ها را در نورهای مختلف می‌بینید</li>
+                        <li>می‌توانید از بین انواع تزیینات مانند سنگ‌دوزی، مرواریددوزی، منجوقدوزی و... انتخاب کنید</li>
+                        <li>در مورد دوام و نحوه نگهداری پارچه‌ها راهنمایی می‌شوید</li>
+                    </ul>
+                    
+                    <h4>۴. الگوسازی و دوخت اولیه</h4>
+                    <p>پس از تأیید نهایی طرح و پارچه، فرآیند دوخت آغاز می‌شود:</p>
+                    <ul>
+                        <li>اندازه‌گیری دقیق توسط متخصص انجام می‌شود</li>
+                        <li>الگوی اختصاصی برای شما طراحی می‌شود</li>
+                        <li>دوخت اولیه با پارچه ساده انجام می‌شود</li>
+                    </ul>
+                    
+                    <h4>۵. فیتینگ و تنظیمات نهایی</h4>
+                    <p>معمولاً ۲-۳ جلسه فیتینگ برای اطمینان از اندازه دقیق لباس نیاز است. در این جلسات:</p>
+                    <ul>
+                        <li>تناسب لباس در تمام قسمت‌ها بررسی می‌شود</li>
+                        <li>تغییرات لازم اعمال می‌شود</li>
+                        <li>جزئیات نهایی مانند دکمه‌ها، زیپ و تزیینات نهایی می‌شود</li>
+                    </ul>
+                    
+                    <h4>۶. تحویل نهایی و راهنمایی نگهداری</h4>
+                    <p>پس از اتمام کار، لباس با بهترین بسته‌بندی به شما تحویل داده می‌شود و راهنمای کامل نگهداری و شستشوی آن ارائه می‌شود.</p>
+                    
+                    <!-- سیستم امتیازدهی -->
+                    <div class="rating-system">
+                        <div class="rating-title">امتیاز به این مقاله:</div>
+                        <div class="rating-stars">
+                            <span class="rating-star" data-rating="1">★</span>
+                            <span class="rating-star" data-rating="2">★</span>
+                            <span class="rating-star" data-rating="3">★</span>
+                            <span class="rating-star" data-rating="4">★</span>
+                            <span class="rating-star" data-rating="5">★</span>
+                        </div>
+                    </div>
+                    
+                    <button class="close-article" onclick="blog.hideFullArticle('post2')">
+                        <i class="fas fa-times"></i> بستن مقاله
+                    </button>
+                </div>
+            </article>
+            
+            <!-- مقاله سوم -->
+            <article class="post-card" id="post3" data-category="fabric">
+                <span class="post-badge">پارچه‌شناسی</span>
+                <div class="post-image-container">
+                    <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" 
+                         alt="پارچه لباس مجلسی" 
+                         class="post-image"
+                         loading="lazy">
+                </div>
+                <div class="post-content">
+                    <div class="post-meta">
+                        <span><i class="far fa-calendar-alt"></i> 25 تیر 1404</span>
+                        <span><i class="far fa-eye"></i> 1,532 بازدید</span>
+                    </div>
+                    <h2 class="post-title">پارچه‌هایی که برای طراحی لباس مجلسی مناسب‌اند</h2>
+                    <p class="post-excerpt">
+                        انتخاب پارچه مناسب نیمی از زیبایی لباس است. در این مقاله به بررسی جامع انواع پارچه‌های مناسب برای لباس‌های مجلسی، ویژگی‌ها و بهترین کاربردهای هرکدام می‌پردازیم.
+                    </p>
+                    <div class="post-tags">
+                        <span class="post-tag">پارچه مجلسی</span>
+                        <span class="post-tag">انتخاب پارچه</span>
+                        <span class="post-tag">جنس پارچه</span>
+                    </div>
+                    <button class="btn" onclick="blog.showFullArticle('post3')">
+                        <i class="fas fa-book-open"></i> ادامه مطلب
+                    </button>
+                </div>
+                
+                <div class="full-article" id="fullArticle3">
+                    <h3>راهنمای جامع انتخاب پارچه برای لباس مجلسی</h3>
+                    <p>انتخاب پارچه مناسب برای لباس مجلسی به فاکتورهای مختلفی مانند فصل، نوع مراسم، سلیقه شخصی و بودجه بستگی دارد. در این مقاله به بررسی کامل بهترین گزینه‌های موجود در بازار می‌پردازیم.</p>
+                    
+                    <h4>۱. ساتن (Satin)</h4>
+                    <p>پارچه‌ای ابریشمی با جلای خاص که بسیار لوکس به نظر می‌رسد. ویژگی‌های اصلی:</p>
+                    <ul>
+                        <li>مناسب برای لباس‌های کلاسیک و مدرن</li>
+                        <li>وزن مناسبی دارد و به خوبی روی بدن می‌افتد</li>
+                        <li>در دو نوع ساتن ابریشم طبیعی و ساتن مصنوعی موجود است</li>
+                        <li>برای لباس‌های میهمانی شبانه، لباس عروس و لباس‌های رسمی مناسب است</li>
+                        <li>نیاز به اتوکشی دقیق دارد</li>
+                    </ul>
+                    
+                    <h4>۲. تور (Lace)</h4>
+                    <p>پارچه‌ای ظریف و توری که معمولاً برای لایه‌های رویی یا بخش‌های تزیینی استفاده می‌شود. ویژگی‌ها:</p>
+                    <ul>
+                        <li>تورهای ایرانی کیفیت بسیار بالایی دارند</li>
+                        <li>برای لباس‌های عروس بسیار پرکاربرد است</li>
+                        <li>در طرح‌های مختلف از گلدار تا هندسی موجود است</li>
+                        <li>معمولاً با لایه زیرین استفاده می‌شود</li>
+                        <li>به شستشوی حرفه‌ای نیاز دارد</li>
+                    </ul>
+                    
+                    <h4>۳. حریر (Chiffon)</h4>
+                    <p>پارچه‌ای نازک و سبک که برای فصل‌های گرم بسیار مناسب است. مشخصات:</p>
+                    <ul>
+                        <li>معمولاً به صورت چند لایه استفاده می‌شود</li>
+                        <li>حالت روان و سیال دارد</li>
+                        <li>برای لباس‌های عروس، لباس مهمانی و دامن‌های بلند مناسب است</li>
+                        <li>به نگهداری دقیق نیاز دارد</li>
+                        <li>در رنگ‌های متنوع موجود</li>
+                                                <li>برای لباس‌های تابستانی و بهاری ایده‌آل است</li>
+                    </ul>
+                    
+                    <h4>۴. مخمل (Velvet)</h4>
+                    <p>پارچه‌ای لوکس و زمستانی با بافت نرم و پرزدار. ویژگی‌های کلیدی:</p>
+                    <ul>
+                        <li>مناسب برای فصل‌های سرد سال</li>
+                        <li>جلوه‌ای مجلسی و سلطنتی دارد</li>
+                        <li>در رنگ‌های عمیق و جذاب موجود است</li>
+                        <li>به مراقبت ویژه نیاز دارد</li>
+                        <li>برای لباس‌های شب، کت و دامن‌های زمستانی عالی است</li>
+                    </ul>
+                    
+                    <h4>۵. ارگانزا (Organza)</h4>
+                    <p>پارچه‌ای نیمه شفاف و نسبتاً سفت که حالت ایستاده دارد. مشخصات:</p>
+                    <ul>
+                        <li>برای ایجاد حجم در دامن‌ها مناسب است</li>
+                        <li>در لباس‌های عروس بسیار پرکاربرد است</li>
+                        <li>معمولاً به صورت لایه‌ای استفاده می‌شود</li>
+                        <li>برای آستین‌های حجم‌دار ایده‌آل است</li>
+                    </ul>
+                    
+                    <h3>نکات کلیدی برای انتخاب پارچه مجلسی</h3>
+                    <p>برای انتخاب بهترین پارچه به این نکات توجه کنید:</p>
+                    <ul>
+                        <li>فصل استفاده از لباس را در نظر بگیرید</li>
+                        <li>راحتی و تنفس پذیری پارچه مهم است</li>
+                        <li>با توجه به فرم بدن خود پارچه انتخاب کنید</li>
+                        <li>به میزان نگهداری مورد نیاز پارچه توجه کنید</li>
+                        <li>همیشه از نمونه پارچه قبل از خرید نهایی دیدن کنید</li>
+                    </ul>
+                    
+                    <!-- سیستم امتیازدهی -->
+                    <div class="rating-system">
+                        <div class="rating-title">امتیاز به این مقاله:</div>
+                        <div class="rating-stars">
+                            <span class="rating-star" data-rating="1">★</span>
+                            <span class="rating-star" data-rating="2">★</span>
+                            <span class="rating-star" data-rating="3">★</span>
+                            <span class="rating-star" data-rating="4">★</span>
+                            <span class="rating-star" data-rating="5">★</span>
+                        </div>
+                    </div>
+                    
+                    <button class="close-article" onclick="blog.hideFullArticle('post3')">
+                        <i class="fas fa-times"></i> بستن مقاله
+                    </button>
+                </div>
+            </article>
+            
+            <!-- مقاله چهارم -->
+            <article class="post-card" id="post4" data-category="care">
+                <span class="post-badge">نگهداری لباس</span>
+                <div class="post-image-container">
+                    <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" 
+                         alt="نگهداری لباس‌های مجلسی" 
+                         class="post-image"
+                         loading="lazy">
+                </div>
+                <div class="post-content">
+                    <div class="post-meta">
+                        <span><i class="far fa-calendar-alt"></i> 10 تیر 1404</span>
+                        <span><i class="far fa-eye"></i> 1,087 بازدید</span>
+                    </div>
+                    <h2 class="post-title">10 نکته طلایی برای نگهداری لباس‌های مجلسی و گران قیمت</h2>
+                    <p class="post-excerpt">
+                        لباس‌های مجلسی سرمایه‌های ارزشمند شما هستند. در این مقاله یاد می‌گیرید چگونه آن‌ها را به بهترین شکل نگهداری کنید تا سال‌ها مانند روز اول بمانند.
+                    </p>
+                    <div class="post-tags">
+                        <span class="post-tag">نگهداری لباس</span>
+                        <span class="post-tag">شستشوی لباس</span>
+                        <span class="post-tag">مراقبت از پارچه</span>
+                    </div>
+                    <button class="btn" onclick="blog.showFullArticle('post4')">
+                        <i class="fas fa-book-open"></i> ادامه مطلب
+                    </button>
+                </div>
+                
+                <div class="full-article" id="fullArticle4">
+                    <h3>راهنمای کامل نگهداری از لباس‌های مجلسی</h3>
+                    <p>لباس‌های مجلسی و طراحی‌شده معمولاً سرمایه‌گذاری‌های ارزشمندی هستند که با رعایت نکات ساده می‌توانید سال‌ها از آنها استفاده کنید. در اینجا 10 نکته کلیدی برای نگهداری اصولی این لباس‌ها را بررسی می‌کنیم.</p>
+                    
+                    <h4>1. روش صحیح آویزان کردن</h4>
+                    <p>نحوه آویزان کردن لباس بسیار مهم است:</p>
+                    <ul>
+                        <li>همیشه از آویزهای پهن و نرم استفاده کنید</li>
+                        <li>برای لباس‌های سنگین از آویزهای تقویت شده استفاده نمایید</li>
+                        <li>لباس را در جایی آویزان کنید که هوا جریان دارد</li>
+                        <li>از آویزان کردن طولانی مدت لباس‌های بسیار سنگین خودداری کنید</li>
+                    </ul>
+                    
+                    <h4>2. اصول شستشو</h4>
+                    <p>برای شستشوی لباس‌های مجلسی:</p>
+                    <ul>
+                        <li>همیشه برچسب راهنمای شستشو را بررسی کنید</li>
+                        <li>برای لباس‌های حساس از خشک‌شویی حرفه‌ای استفاده نمایید</li>
+                        <li>در صورت شستشوی دستی از آب ولرم و شوینده ملایم استفاده کنید</li>
+                        <li>هرگز لباس را چنگ نزنید یا فشار ندهید</li>
+                    </ul>
+                    
+                    <h4>3. روش صحیح خشک کردن</h4>
+                    <p>برای خشک کردن لباس‌های مجلسی:</p>
+                    <ul>
+                        <li>هرگز در معرض نور مستقیم خورشید قرار ندهید</li>
+                        <li>روی سطح تمیز و خشک پهن کنید</li>
+                        <li>از آویزان کردن لباس‌های خیس خودداری کنید</li>
+                        <li>برای خشک کردن سریع از سشوار استفاده نکنید</li>
+                    </ul>
+                    
+                    <h4>4. اصول اتوکشی</h4>
+                    <p>برای اتو کردن لباس‌های ظریف:</p>
+                    <ul>
+                        <li>همیشه از درجه حرارت مناسب پارچه استفاده کنید</li>
+                        <li>بین لباس و اتو یک پارچه نازک قرار دهید</li>
+                        <li>برای پارچه‌های حساس از بخارشوی استفاده نمایید</li>
+                        <li>از اتو کشیدن مستقیم تزیینات خودداری کنید</li>
+                    </ul>
+                    
+                    <h4>5. روش‌های صحیح نگهداری در کمد</h4>
+                    <p>برای نگهداری بلندمدت:</p>
+                    <ul>
+                        <li>لباس‌ها را در کاورهای پارچه‌ای نگهداری کنید</li>
+                        <li>از نایلون‌های معمولی استفاده نکنید</li>
+                        <li>در کمد از ضد بید و رطوبت‌گیر استفاده نمایید</li>
+                        <li>هر چند ماه یکبار لباس‌ها را بررسی و هوا دهید</li>
+                    </ul>
+                    
+                    <!-- سیستم امتیازدهی -->
+                    <div class="rating-system">
+                        <div class="rating-title">امتیاز به این مقاله:</div>
+                        <div class="rating-stars">
+                            <span class="rating-star" data-rating="1">★</span>
+                            <span class="rating-star" data-rating="2">★</span>
+                            <span class="rating-star" data-rating="3">★</span>
+                            <span class="rating-star" data-rating="4">★</span>
+                            <span class="rating-star" data-rating="5">★</span>
+                        </div>
+                    </div>
+                    
+                    <button class="close-article" onclick="blog.hideFullArticle('post4')">
+                        <i class="fas fa-times"></i> بستن مقاله
+                    </button>
+                </div>
+            </article>
+        </section>
+    </main>
+    
+    <!-- فوتر -->
+   <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>درباره مزون روپا</h4>
+                    <p>مزون روپا با بیش از ۲۵ سال سابقه در طراحی و دوخت لباس سفارشی زنانه، مفتخر است با بهره‌گیری از بهترین طراحان و خیاطان، لباس‌هایی منحصر به فرد و با کیفیت برای شما عزیزان تولید کند.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>دسترسی سریع</h4>
+                    <ul>
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="portfolio.html">نمونه‌کارها</a></li>
+                        <li><a href="measurement-guide.html">راهنمای اندازه‌گیری</a></li>
+                        <li><a href="faq.html">سوالات متداول</a></li>
+                        <li><a href="terms.html">شرایط و ضوابط</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>پشتیبانی</h4>
+                    <ul>
+                        <li><a href="order-process.html">فرآیند سفارش و رزرو</a></li>
+                        <li><a href="contact.html">تماس با ما</a></li>
+                        <li><a href="https://t.me/M_laleh">پشتیبانی تلگرام</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© ۱۴۰۴ تمام حقوق برای مزون روپا محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- اسکریپت‌های جاوااسکریپت -->
+    <script>
+        // شی blog برای مدیریت عملکردهای بلاگ
+        const blog = {
+            // نمایش مقاله کامل
+            showFullArticle: function(postId) {
+                const fullArticle = document.getElementById(`fullArticle${postId.slice(4)}`);
+                fullArticle.classList.add('show');
+                document.getElementById(postId).scrollIntoView({ behavior: 'smooth' });
+            },
+            
+            // مخفی کردن مقاله کامل
+            hideFullArticle: function(postId) {
+                const fullArticle = document.getElementById(`fullArticle${postId.slice(4)}`);
+                fullArticle.classList.remove('show');
+            },
+            
+            // مدیریت سیستم امتیازدهی
+            setupRating: function() {
+                document.querySelectorAll('.rating-star').forEach(star => {
+                    star.addEventListener('click', function() {
+                        const rating = parseInt(this.getAttribute('data-rating'));
+                        const starsContainer = this.parentElement;
+                        
+                        // بروزرسانی وضعیت ستاره‌ها
+                        starsContainer.querySelectorAll('.rating-star').forEach((s, index) => {
+                            if (index < rating) {
+                                s.classList.add('active');
+                            } else {
+                                s.classList.remove('active');
+                            }
+                        });
+                        
+                        // در اینجا می‌توانید امتیاز را به سرور ارسال کنید
+                        console.log(`امتیاز ${rating} داده شد`);
+                    });
+                });
+            },
+            
+            // مدیریت منوی همبرگر در نسخه موبایل
+            setupMobileMenu: function() {
+                const hamburger = document.getElementById('hamburger');
+                const navLinks = document.getElementById('navLinks');
+                
+                hamburger.addEventListener('click', function() {
+                    navLinks.classList.toggle('active');
+                    hamburger.innerHTML = navLinks.classList.contains('active') ? 
+                        '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+                });
+            },
+            
+            // مدیریت سیستم جستجو
+            setupSearch: function() {
+                const searchBtn = document.getElementById('searchBtn');
+                const searchInput = document.getElementById('searchInput');
+                
+                searchBtn.addEventListener('click', function() {
+                    blog.performSearch(searchInput.value.trim());
+                });
+                
+                searchInput.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        blog.performSearch(this.value.trim());
+                    }
+                });
+            },
+            
+            // اجرای جستجو
+            performSearch: function(query) {
+                if (query.length < 2) {
+                    alert('لطفاً عبارت جستجو را وارد کنید (حداقل 2 کاراکتر)');
+                    return;
+                }
+                
+                const posts = document.querySelectorAll('.post-card');
+                let found = false;
+                
+                posts.forEach(post => {
+                    const title = post.querySelector('.post-title').textContent;
+                    const excerpt = post.querySelector('.post-excerpt').textContent;
+                    const tags = post.querySelector('.post-tags').textContent;
+                    
+                    if (title.includes(query) || excerpt.includes(query) || tags.includes(query)) {
+                        post.style.display = 'flex';
+                        found = true;
+                    } else {
+                        post.style.display = 'none';
+                    }
+                });
+                
+                if (!found) {
+                    alert('نتیجه‌ای برای جستجوی شما یافت نشد');
+                }
+            },
+            
+            // مقداردهی اولیه
+            init: function() {
+                this.setupRating();
+                this.setupMobileMenu();
+                this.setupSearch();
+            }
+        };
+        
+        // مقداردهی اولیه زمانی که صفحه لود شد
+        document.addEventListener('DOMContentLoaded', function() {
+            blog.init();
+        });
+    </script>
+</body>
+</html>

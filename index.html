@@ -1,0 +1,1355 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مزون روپا | طراحی و دوخت سفارشی لباس زنانه</title>
+    <meta name="description" content="مزون روپا، مرکز تخصصی طراحی و دوخت سفارشی لباس عروس و مجلسی. هنر، ظرافت و تجمل در هر دوخت برای لحظات خاص شما.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <style>
+        /* استایل‌های عمومی */
+        :root {
+            --primary-color: #98FF98;
+            --text-color: #333;
+            --light-text-color: #666;
+            --background-color: #FFFFFF;
+            --light-gray-bg: #F9F9F9;
+            --border-color: #EAEAEA;
+            --header-font: 'Cormorant Garamond', serif;
+            --body-font: 'Vazirmatn', sans-serif;
+            --english-font: 'Poppins', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--body-font);
+            color: var(--text-color);
+            background-color: var(--background-color);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* هدر و ناوبری */
+        .main-header {
+            background: var(--background-color);
+            border-bottom: 1px solid var(--border-color);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .main-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo a {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--text-color);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo i {
+            color: var(--primary-color);
+            margin-left: 10px;
+        }
+
+        .main-nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .main-nav a {
+            font-size: 1rem;
+            font-weight: 400;
+            color: var(--text-color);
+            text-decoration: none;
+            padding-bottom: 5px;
+            border-bottom: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .main-nav a.active, .main-nav a:hover {
+            color: var(--text-color);
+            border-bottom-color: var(--primary-color);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .phone-link {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-color);
+            text-decoration: none;
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 30px;
+            height: 21px;
+        }
+
+        .hamburger span {
+            height: 3px;
+            width: 100%;
+            background-color: var(--text-color);
+            border-radius: 3px;
+            transition: all 0.3s ease;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: translateY(9px) rotate(45deg);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: translateY(-9px) rotate(-45deg);
+        }
+
+        /* بخش هیرو */
+        .hero {
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("assets/images/hero-section/hero.png") no-repeat center center/cover;
+            color: white;
+            position: relative;
+        }
+
+        .hero-content {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 40px;
+            border-radius: 5px;
+            margin: 0 auto;
+            max-width: 800px;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--primary-color);
+            color: var(--text-color);
+            font-weight: 600;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            border: 2px solid var(--primary-color);
+            text-decoration: none;
+            cursor: pointer;
+            font-family: var(--body-font);
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+
+        .btn:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+        }
+
+        .btn-loading {
+            position: relative;
+            color: transparent;
+        }
+
+        .btn-loading::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            top: 50%;
+            left: 50%;
+            margin: -10px 0 0 -10px;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: #fff;
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* بخش خدمات */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--primary-color);
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--light-text-color);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* استایل اسلایدر */
+        .services-swiper {
+            width: 100%;
+            padding: 30px 0;
+        }
+
+        .services-swiper .swiper-wrapper {
+            padding: 20px 0;
+        }
+
+        .services-swiper .swiper-slide {
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            height: auto;
+        }
+
+        .service-card {
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            width: 100%;
+            max-width: 300px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .card-image {
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+            background-color: #f5f5f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover .card-image img {
+            transform: scale(1.05);
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .card-content p {
+            color: var(--light-text-color);
+            margin-bottom: 15px;
+        }
+
+        /* بخش فرآیند */
+        .section-bg {
+            background-color: var(--light-gray-bg);
+        }
+
+        .services-process {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .service-step {
+            flex-basis: 22%;
+            min-width: 250px;
+        }
+
+        .service-step-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            background-color: #e8f9e8;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .service-step h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        /* بخش نظرات */
+        .testimonials-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .testimonial-card {
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .testimonial-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-name {
+            font-weight: 600;
+        }
+
+        .testimonial-service {
+            color: var(--light-text-color);
+            font-size: 0.9rem;
+        }
+
+        .testimonial-rating {
+            color: #FFD700;
+        }
+
+        .testimonial-text {
+            line-height: 1.6;
+        }
+
+        .testimonial-form-container {
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .testimonial-form-container h3 {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            border-radius: 5px;
+            font-family: inherit;
+        }
+
+        .rating {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .stars {
+            display: flex;
+            gap: 5px;
+        }
+
+        .stars i {
+            cursor: pointer;
+            font-size: 1.2rem;
+            color: #ddd;
+            transition: color 0.2s;
+        }
+
+        .stars i.active,
+        .stars i:hover {
+            color: #FFD700;
+        }
+
+        /* اسلایدر نظرات */
+        .testimonials-slider {
+            width: 100%;
+            padding: 30px 0;
+            margin-bottom: 50px;
+        }
+        
+        .testimonial-slide {
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            height: auto;
+            margin: 0 10px;
+        }
+
+        /* پیام‌های وضعیت */
+        .status-message {
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+            text-align: center;
+            display: none;
+        }
+
+        .status-success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .status-error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        .status-loading {
+            background-color: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
+        }
+
+        /* فوتر */
+        .main-footer {
+            background-color: var(--text-color);
+            color: #f0f0f0;
+            padding: 60px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h4 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .footer-section p, .footer-section a {
+            color: #ccc;
+        }
+
+        .footer-section a:hover {
+            color: var(--primary-color);
+        }
+
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+
+        .social-links a {
+            margin-right: 15px;
+            font-size: 1.5rem;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #444;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        /* دکمه شناور */
+        .floating-chat {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background-color: var(--primary-color);
+            color: var(--text-color);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            z-index: 999;
+        }
+
+        .floating-chat:hover {
+            transform: scale(1.1);
+        }
+
+        .floating-chat i {
+            font-size: 24px;
+        }
+
+        .floating-chat span {
+            display: none;
+        }
+
+        /* استایل‌های اضافه شده برای رفع مشکلات */
+        .english-font {
+            font-family: var(--english-font);
+        }
+        
+        .no-scroll {
+            overflow: hidden;
+        }
+        
+        .placeholder-image {
+            background-color: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 14px;
+        }
+
+        /* رفع مشکل جهت فلش‌های اسلایدر */
+        .swiper-button-next:after, 
+        .swiper-button-prev:after {
+            transform: none !important;
+        }
+        
+        .swiper-button-next {
+            right: auto !important;
+            left: 10px !important;
+        }
+        
+        .swiper-button-prev {
+            left: auto !important;
+            right: 10px !important;
+        }
+        
+        /* برای حالت RTL باید جهت فلش‌ها معکوس شود */
+        .swiper-button-next:after {
+            content: 'prev' !important;
+        }
+        
+        .swiper-button-prev:after {
+            content: 'next' !important;
+        }
+
+        /* رسپانسیو */
+        @media (max-width: 1200px) {
+            .hero h1 {
+                font-size: 3.5rem;
+            }
+            
+            .services-process {
+                gap: 30px;
+            }
+            
+            .service-step {
+                flex-basis: 45%;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .services-process {
+                gap: 30px;
+            }
+            
+            .service-step {
+                flex-basis: 45%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .main-nav {
+                position: fixed;
+                top: 80px;
+                right: -100%;
+                width: 80%;
+                height: calc(100vh - 80px);
+                background-color: var(--background-color);
+                flex-direction: column;
+                justify-content: flex-start;
+                align-items: center;
+                padding-top: 40px;
+                transition: right 0.4s ease-in-out;
+                box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+            }
+
+            .main-nav.active {
+                right: 0;
+            }
+            
+            .main-nav ul {
+                flex-direction: column;
+                gap: 30px;
+                text-align: center;
+                width: 100%;
+            }
+
+            .main-nav a {
+                font-size: 1.2rem;
+                display: block;
+                padding: 10px 0;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .header-actions .phone-link span {
+                display: none;
+            }
+
+            .hero {
+                height: 60vh;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .service-step {
+                flex-basis: 100%;
+            }
+            
+            .section {
+                padding: 60px 0;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .floating-chat {
+                bottom: 20px;
+                left: 20px;
+                width: 50px;
+                height: 50px;
+            }
+            
+            .floating-chat i {
+                font-size: 20px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-content {
+                padding: 20px;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .btn {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .card-content {
+                padding: 15px;
+            }
+            
+            .card-content h3 {
+                font-size: 1.3rem;
+            }
+            
+            .testimonial-form-container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" title="بازگشت به صفحه اصلی مزون روپا">
+                    <span>مزون روپا</span>
+                    <i class="fas fa-ribbon"></i>
+                </a>
+            </div>
+            
+            <nav class="main-nav" aria-label="منوی اصلی">
+                <ul>
+                    <li><a href="index.html" class="active">خانه</a></li>
+                    <li><a href="about.html">درباره ما</a></li>
+                    <li><a href="portfolio.html">نمونه‌کارها</a></li>
+                    <li><a href="measurement-guide.html">راهنمای اندازه‌گیری</a></li>
+                    <li><a href="order-process.html">فرآیند سفارش</a></li>
+                    <li><a href="faq.html">سوالات متداول</a></li>
+                    <li><a href="contact.html">تماس با ما</a></li>
+                    <li><a href="terms.html">شرایط و ضوابط</a></li>
+                    <li><a href="blog.html">بلاگ</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="tel:+989123456789" class="phone-link">
+                    <i class="fas fa-phone"></i>
+                    <span>۰۹۱۴۷۷۴۵۶۰۶</span>
+                </a>
+                <button class="hamburger" aria-expanded="false" aria-label="منو">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" 
+            style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+            url('assets/images/hero-section/hero.png') no-repeat center center/cover;">
+            <div class="hero-content">
+                <h1>هنر و ظرافت در هر دوخت</h1>
+                <p>در مزون روپا، رویاهای شما را به تن‌پوشی بی‌نظیر و لوکس تبدیل می‌کنیم.</p>
+                <div class="hero-buttons">
+                    <a href="portfolio.html" class="btn">مشاهده نمونه‌کارها</a>
+                    <a href="measurement-guide.html" class="btn">راهنمای اندازه‌گیری</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Services Section -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>خدمات تخصصی ما</h2>
+                    <p class="section-subtitle">طراحی و دوخت سفارشی با بالاترین کیفیت برای مناسبت‌های خاص</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Slider main container -->
+                    <div class="swiper services-swiper">
+                        <!-- Additional required wrapper -->
+                        <div class="swiper-wrapper">
+                            <!-- Slides -->
+                            <!-- کارت 1: لباس شب -->
+                            <div class="swiper-slide">
+                                <div class="service-card" data-category="evening">
+                                    <div class="card-image">
+                                        <img src="assets/images/لباس%20شب/shab_001.jpg" alt="لباس شب" loading="lazy" onerror="this.parentElement.classList.add('placeholder-image'); this.style.display='none'; this.parentElement.innerHTML='تصویر لباس شب'">
+                                    </div>
+                                    <div class="card-content">
+                                        <h3>لباس شب</h3>
+                                        <p>طراحی خاص برای مجالس و مهمانی‌های شبانه با پارچه‌های لوکس</p>
+                                        <a href="portfolio.html?category=evening" class="btn">نمونه‌کارها</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- کارت 2: لباس عروس -->
+                            <div class="swiper-slide">
+                                <div class="service-card" data-category="wedding">
+                                    <div class="card-image">
+                                        <img src="assets/images/wedding/wedding_001.jpg" alt="لباس عروس" loading="lazy" onerror="this.parentElement.classList.add('placeholder-image'); this.style.display='none'; this.parentElement.innerHTML='تصویر لباس عروس'">
+                                    </div>
+                                    <div class="card-content">
+                                        <h3>لباس عروس</h3>
+                                        <p>طراحی و دوخت سفارسی لباس عروس با پارچه‌های لوکس و دوخت بی‌نقص</p>
+                                        <a href="portfolio.html?category=wedding" class="btn">نمونه‌کارها</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- کارت 3: لباس نامزدی و عقد -->
+                            <div class="swiper-slide">
+                                <div class="service-card" data-category="engagement">
+                                    <div class="card-image">
+                                        <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20عقد%20(5).jpg" alt="لباس نامزدی و عقد" loading="lazy" onerror="this.parentElement.classList.add('placeholder-image'); this.style.display='none'; this.parentElement.innerHTML='تصویر لباس نامزدی'">
+                                    </div>
+                                    <div class="card-content">
+                                        <h3>لباس نامزدی و عقد</h3>
+                                        <p>طراحی مدرن و شیک برای مراسم نامزدی با پارچه‌های باکیفیت</p>
+                                        <a href="portfolio.html?category=engagement" class="btn">نمونه‌کارها</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- کارت 4: پیراهن زنانه -->
+                            <div class="swiper-slide">
+                                <div class="service-card" data-category="shirt">
+                                    <div class="card-image">
+                                        <img src="assets/images/پیراهن%20زنانه/002.jpg" alt="پیراهن زنانه" loading="lazy" onerror="this.parentElement.classList.add('placeholder-image'); this.style.display='none'; this.parentElement.innerHTML='تصویر پیراهن'">
+                                    </div>
+                                    <div class="card-content">
+                                        <h3>پیراهن زنانه</h3>
+                                        <p>ترکیب سنت و مدرنیته در طراحی لباس برای انواع مراسم</p>
+                                        <a href="portfolio.html?category=shirt" class="btn">نمونه‌کارها</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- کارت 5: مانتو -->
+                            <div class="swiper-slide">
+                                <div class="service-card" data-category="manto">
+                                    <div class="card-image">
+                                        <img src="assets/images/مانتو%20و%20کت/ropa_mezon__20220615_p_2861283481961549335_1_2861283481961549335.webp" alt="مانتو" loading="lazy" onerror="this.parentElement.classList.add('placeholder-image'); this.style.display='none'; this.parentElement.innerHTML='تصویر مانتو'">
+                                    </div>
+                                    <div class="card-content">
+                                        <h3>مانتو و کت</h3>
+                                        <p>طراحی‌های شیک و روزمره با پارچه‌های باکیفیت و دوخت دقیق</p>
+                                        <a href="portfolio.html?category=manto" class="btn">نمونه‌کارها</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- کارت 6: کت و دامن -->
+                            <div class="swiper-slide">
+                                <div class="service-card" data-category="coat-skirt">
+                                    <div class="card-image">
+                                        <img src="assets/images/کت%20و%20دامن/001.jpg" alt="کت و دامن" loading="lazy" onerror="this.parentElement.classList.add('placeholder-image'); this.style.display='none'; this.parentElement.innerHTML='تصویر کت و دامن'">
+                                    </div>
+                                    <div class="card-content">
+                                        <h3>کت و دامن</h3>
+                                        <p>طراحی رسمی و مجلسی برای محیط‌های کاری و رسمی</p>
+                                        <a href="portfolio.html?category=coat-skirt" class="btn">نمونه‌کارها</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- کارت 7: لباس سرهم -->
+                            <div class="swiper-slide">
+                                <div class="service-card" data-category="one-piece">
+                                    <div class="card-image">
+                                        <img src="assets/images/سرهم/001.jpg" alt="لباس سرهم" loading="lazy" onerror="this.parentElement.classList.add('placeholder-image'); this.style.display='none'; this.parentElement.innerHTML='تصویر لباس سرهم'">
+                                    </div>
+                                    <div class="card-content">
+                                        <h3>لباس سرهم</h3>
+                                        <p>طراحی کلاسیک و رسمی برای مناسبت‌های خاص</p>
+                                        <a href="portfolio.html?category=one-piece" class="btn">نمونه‌کارها</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- کارت 8: کت و شلوار -->
+                            <div class="swiper-slide">
+                                <div class="service-card" data-category="coat-pants">
+                                    <div class="card-image">
+                                        <img src="assets/images/کت%20وشلوار/001.jpg" alt="کت و شلوار" loading="lazy" onerror="this.parentElement.classList.add('placeholder-image'); this.style.display='none'; this.parentElement.innerHTML='تصویر کت و شلوار'">
+                                    </div>
+                                    <div class="card-content">
+                                        <h3>کت و شلوار</h3>
+                                        <p>طراحی مدرن و شیک برای مراسم رسمی و مهمانی‌ها</p>
+                                        <a href="portfolio.html?category=coat-pants" class="btn">نمونه‌کارها</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- If we need pagination -->
+                        <div class="swiper-pagination"></div>
+                        
+                        <!-- If we need navigation buttons -->
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="section section-bg">
+            <div class="container">
+                <div class="section-title">
+                    <h2>سفر شما با ما</h2>
+                    <p class="section-subtitle">یک سفر لذت‌بخش از ایده تا واقعیت. ما در تمام مراحل کنار شما هستیم تا بهترین تجربه را داشته باشید.</p>
+                </div>
+                <div class="services-process">
+                    <div class="service-step">
+                        <div class="service-step-icon">
+                            <i class="fas fa-ruler-combined"></i>
+                        </div>
+                        <h3>اندازه‌گیری</h3>
+                        <p>اندازه‌گیری دقیق توسط متخصصین ما یا طبق راهنمای ما</p>
+                    </div>
+                    <div class="service-step">
+                        <div class="service-step-icon">
+                            <i class="fas fa-tshirt"></i>
+                        </div>
+                        <h3>انتخاب پارچه</h3>
+                        <p>مشاوره تخصصی برای انتخاب بهترین پارچه</p>
+                    </div>
+                    <div class="service-step">
+                        <div class="service-step-icon">
+                            <i class="fas fa-cut"></i>
+                        </div>
+                        <h3>طراحی و دوخت</h3>
+                        <p>طراحی اختصاصی و دوخت با کیفیت بالا</p>
+                    </div>
+                    <div class="service-step">
+                        <div class="service-step-icon">
+                            <i class="fas fa-gift"></i>
+                        </div>
+                        <h3>تحویل نهایی</h3>
+                        <p>تحویل با بسته‌بندی لوکس و تضمین کیفیت</p>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 40px;">
+                    <a href="order-process.html" class="btn">مشاهده کامل فرآиند و رزرو وقت</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>نظرات مشتریان ما</h2>
+                    <p class="section-subtitle">تجربه‌های واقعی مشتریان ما از همکاری با مزون روپا</p>
+                </div>
+                
+                <!-- اسلایدر نظرات -->
+                <div class="swiper testimonials-slider">
+                    <div class="swiper-wrapper" id="testimonials-slider-wrapper">
+                        <!-- محتوای اسلایدر با JavaScript پر خواهد شد -->
+                    </div>
+                    <!-- If we need pagination -->
+                    <div class="swiper-pagination"></div>
+                    
+                    <!-- If we need navigation buttons -->
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+                
+                <!-- فرم ثبت نظر -->
+                <div class="testimonial-form-container">
+                    <h3>تجربه خود را با ما به اشتراک بگذارید</h3>
+                    <form id="testimonial-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="نام و نام خانوادگی" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="service" name="service" placeholder="نوع خدمت دریافتی" required>
+                        </div>
+                        <div class="form-group">
+                            <div class="rating">
+                                <span>امتیاز:</span>
+                                <div class="stars" id="rating-stars">
+                                    <i class="fas fa-star" data-rating="1"></i>
+                                    <i class="fas fa-star" data-rating="2"></i>
+                                    <i class="fas fa-star" data-rating="3"></i>
+                                    <i class="fas fa-star" data-rating="4"></i>
+                                    <i class="fas fa-star" data-rating="5"></i>
+                                </div>
+                                <input type="hidden" id="rating" name="rating" value="5" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="نظر شما درباره خدمات ما" required></textarea>
+                        </div>
+                        <button type="submit" class="btn" id="submit-testimonial">ارسال نظر</button>
+                    </form>
+                    <div id="status-message" class="status-message"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>درباره مزون روپا</h4>
+                <p>مزون روپا با بیش از ۲۵ سال سابقه در طراحی و دوخت لباس سفارشی زنانه، مفتخر است با بهره‌گیری از بهترین طراحان و خیاطان، لباس‌هایی منحصر به فرد و با کیفیت برای شما عزیزان تولید کند.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/ropa_mezon_?igsh=eGVybHVjanJwaXhm" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://t.me/M_laleh" target="_blank"><i class="fab fa-telegram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>دسترسی سریع</h4>
+                <ul>
+                    <li><a href="about.html">درباره ما</a></li>
+                    <li><a href="portfolio.html">نمونه‌کارها</a></li>
+                    <li><a href="measurement-guide.html">راهنمای اندازه‌گیری</a></li>
+                    <li><a href="faq.html">سوالات متداول</a></li>
+                    <li><a href="terms.html">شرایط و ضوابط</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>پشتیبانی</h4>
+                <ul>
+                    <li><a href="order-process.html">فرآیند سفارش و رزرو</a></li>
+                    <li><a href="contact.html">تماس با ما</a></li>
+                    <li><a href="https://t.me/M_laleh" target="_blank">پشتیبانی تلگرام</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© ۱۴۰۴ تمام حقوق برای مزون روپا محفوظ است.</p>
+        </div>
+    </div>
+</footer>
+    
+    <!-- دکمه شناور تلگرام -->
+    <a href="https://t.me/M_laleh" class="floating-chat" target="_blank" title="ارسال پیام در تلگرام">
+        <i class="fab fa-telegram-plane"></i>
+        <span>ارسال پیام</span>
+    </a>
+
+    <!-- اسکریپت‌ها -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        // منوی همبرگر
+        document.addEventListener('DOMContentLoaded', function() {
+            const hamburger = document.querySelector('.hamburger');
+            const mainNav = document.querySelector('.main-nav');
+            
+            hamburger.addEventListener('click', function() {
+                this.classList.toggle('active');
+                mainNav.classList.toggle('active');
+                document.body.classList.toggle('no-scroll');
+                
+                // به‌روزرسانی وضعیت aria-expanded
+                const isExpanded = this.classList.contains('active');
+                this.setAttribute('aria-expanded', isExpanded);
+            });
+            
+            // بستن منو هنگام کلیک روی لینک‌ها
+            const navLinks = document.querySelectorAll('.main-nav a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    hamburger.classList.remove('active');
+                    mainNav.classList.remove('active');
+                    document.body.classList.remove('no-scroll');
+                    hamburger.setAttribute('aria-expanded', 'false');
+                });
+            });
+            
+            // اسلایدر خدمات
+            const servicesSwiper = new Swiper('.services-swiper', {
+                slidesPerView: 1,
+                spaceBetween: 20,
+                loop: true,
+                rtl: true,
+                autoplay: {
+                    delay: 3000,
+                    disableOnInteraction: false,
+                },
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                },
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                },
+                breakpoints: {
+                    640: {
+                        slidesPerView: 2,
+                    },
+                    992: {
+                        slidesPerView: 3,
+                    },
+                    1200: {
+                        slidesPerView: 4,
+                    },
+                },
+            });
+            
+            // اسلایدر نظرات
+            const testimonialsSwiper = new Swiper('.testimonials-slider', {
+                slidesPerView: 1,
+                spaceBetween: 20,
+                loop: true,
+                rtl: true,
+                autoplay: {
+                    delay: 4000,
+                    disableOnInteraction: false,
+                },
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                },
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                },
+                breakpoints: {
+                    768: {
+                        slidesPerView: 2,
+                    },
+                    992: {
+                        slidesPerView: 3,
+                    },
+                },
+            });
+            
+            // سیستم ستاره‌های امتیازدهی
+            const stars = document.querySelectorAll('.stars i');
+            const ratingInput = document.getElementById('rating');
+            
+            stars.forEach(star => {
+                star.addEventListener('click', () => {
+                    const rating = star.getAttribute('data-rating');
+                    ratingInput.value = rating;
+                    
+                    stars.forEach(s => {
+                        if (s.getAttribute('data-rating') <= rating) {
+                            s.classList.add('active');
+                        } else {
+                            s.classList.remove('active');
+                        }
+                    });
+                });
+                
+                star.addEventListener('mouseover', () => {
+                    const rating = star.getAttribute('data-rating');
+                    
+                    stars.forEach(s => {
+                        if (s.getAttribute('data-rating') <= rating) {
+                            s.classList.add('active');
+                        } else {
+                            s.classList.remove('active');
+                        }
+                    });
+                });
+                
+                star.addEventListener('mouseout', () => {
+                    const currentRating = ratingInput.value;
+                    
+                    stars.forEach(s => {
+                        if (s.getAttribute('data-rating') <= currentRating) {
+                            s.classList.add('active');
+                        } else {
+                            s.classList.remove('active');
+                        }
+                    });
+                });
+            });
+            
+            // فرم ارسال نظر
+            const testimonialForm = document.getElementById('testimonial-form');
+            const statusMessage = document.getElementById('status-message');
+            
+            testimonialForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const submitBtn = document.getElementById('submit-testimonial');
+                const name = document.getElementById('name').value;
+                const service = document.getElementById('service').value;
+                const rating = document.getElementById('rating').value;
+                const message = document.getElementById('message').value;
+                
+                // نمایش وضعیت در حال بارگذاری
+                statusMessage.textContent = 'در حال ارسال نظر...';
+                statusMessage.className = 'status-message status-loading';
+                statusMessage.style.display = 'block';
+                
+                submitBtn.disabled = true;
+                submitBtn.classList.add('btn-loading');
+                
+                // شبیه‌سازی ارسال فرم (در حالت واقعی باید به سرور ارسال شود)
+                setTimeout(() => {
+                    // اضافه کردن نظر جدید به اسلایدر
+                    const testimonialHTML = `
+                        <div class="swiper-slide">
+                            <div class="testimonial-slide">
+                                <div class="testimonial-header">
+                                    <div>
+                                        <div class="testimonial-name">${name}</div>
+                                        <div class="testimonial-service">${service}</div>
+                                    </div>
+                                    <div class="testimonial-rating">
+                                        ${'★'.repeat(rating)}${'☆'.repeat(5 - rating)}
+                                    </div>
+                                </div>
+                                <div class="testimonial-text">${message}</div>
+                            </div>
+                        </div>
+                    `;
+                    
+                    // اضافه کردن نظر جدید به اسلایدر
+                    const wrapper = document.getElementById('testimonials-slider-wrapper');
+                    wrapper.insertAdjacentHTML('beforeend', testimonialHTML);
+                    
+                    // به‌روزرسانی اسلایدر
+                    testimonialsSwiper.update();
+                    
+                    // نمایش پیام موفقیت
+                    statusMessage.textContent = 'نظر شما با موفقیت ثبت شد. پس از تایید نمایش داده خواهد شد.';
+                    statusMessage.className = 'status-message status-success';
+                    
+                    // ریست کردن فرم
+                    testimonialForm.reset();
+                    
+                    // بازگرداندن ستاره‌ها به حالت اولیه
+                    stars.forEach(s => {
+                        if (s.getAttribute('data-rating') <= 5) {
+                            s.classList.add('active');
+                        }
+                    });
+                    ratingInput.value = 5;
+                    
+                    submitBtn.disabled = false;
+                    submitBtn.classList.remove('btn-loading');
+                    
+                    // پنهان کردن پیام پس از 5 ثانیه
+                    setTimeout(() => {
+                        statusMessage.style.display = 'none';
+                    }, 5000);
+                }, 1500);
+            });
+            
+            // بارگذاری نظرات نمونه
+            const sampleTestimonials = [
+                {
+                    name: 'فاطمه احمدی',
+                    service: 'لباس عروس',
+                    rating: 5,
+                    message: 'از همکاری با مزون روپا بسیار راضی بودم. کیفیت دوخت و طراحی لباس عروسم بی‌نظیر بود. ممنون از تیم حرفه‌ای شما.'
+                },
+                {
+                    name: 'زهرا حسینی',
+                    service: 'لباس شب',
+                    rating: 5,
+                    message: ' دوخت بسیار تمیز. برای مهمانی عروسی دوستم سفارش دادم و همه تعریف کردن.'
+                },
+                {
+                    name: 'مریم رضایی',
+                    service: 'مانتو',
+                    rating: 4,
+                    message: 'کیفیت کار خوب بود  در کل از خرید راضی بودم.'
+                },
+                {
+                    name: 'سارا محمدی',
+                    service: 'کت و دامن',
+                    rating: 5,
+                    message: 'برای مصاحبه شغلی سفارش دادم و واقعا حرفه‌ای و شیک بود. ممنون از مشاوره خوبتون.'
+                }
+            ];
+            
+            const testimonialsWrapper = document.getElementById('testimonials-slider-wrapper');
+            
+            sampleTestimonials.forEach(testimonial => {
+                const testimonialHTML = `
+                    <div class="swiper-slide">
+                        <div class="testimonial-slide">
+                            <div class="testimonial-header">
+                                <div>
+                                    <div class="testimonial-name">${testimonial.name}</div>
+                                    <div class="testimonial-service">${testimonial.service}</div>
+                                </div>
+                                <div class="testimonial-rating">
+                                    ${'★'.repeat(testimonial.rating)}${'☆'.repeat(5 - testimonial.rating)}
+                                </div>
+                            </div>
+                            <div class="testimonial-text">${testimonial.message}</div>
+                        </div>
+                    </div>
+                `;
+                
+                testimonialsWrapper.insertAdjacentHTML('beforeend', testimonialHTML);
+            });
+            
+            // به‌روزرسانی اسلایدر پس از بارگذاری نظرات
+            testimonialsSwiper.update();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>درباره ما | مزون روپا</title>
+    <meta name="description" content="آشنایی با داستان، رسالت و تیم خلاق مزون روپا. ما به خلق لباس‌هایی که بیانگر شخصیت شماست، باور داریم.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* استایل‌های اختصاصی صفحه درباره ما */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .about-video {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .about-video video {
+            width: 100%;
+            display: block;
+        }
+        
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .achievement-item {
+            text-align: center;
+            padding: 30px 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .counter {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            font-family: var(--header-font);
+        }
+        
+        .honors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .honor-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+        
+        .honor-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .honor-image img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        .honor-content {
+            padding: 20px;
+        }
+        
+        .honor-content h3 {
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .team-member {
+            text-align: center;
+        }
+        
+        .team-member img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 5px solid var(--primary-color);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 50px auto 0;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            width: 2px;
+            background: var(--primary-color);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -1px;
+        }
+        
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            width: 50%;
+            box-sizing: border-box;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            left: 0;
+        }
+        
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+        
+        .timeline-year {
+            padding: 10px 15px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 30px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        
+        .timeline-content {
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        @media (max-width: 768px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .timeline::before {
+                left: 31px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            
+            .timeline-item:nth-child(even) {
+                left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+   <!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مزون روپا | طراحی و دوخت سفارشی لباس زنانه</title>
+    <meta name="description" content="مزون روپا، مرکز تخصصی طراحی و دوخت سفارشی لباس عروس و مجلسی. هنر، ظرافت و تجمل در هر دوخت برای لحظات خاص شما.">
+    <meta property="og:title" content="مزون روپا | طراحی و دوخت سفارشی لباس زنانه">
+    <meta property="og:description" content="طراحی و دوخت سفارشی لباس عروس و مجلسی با کیفیت عالی و قیمت مناسب">
+    <meta property="og:image" content="https://example.com/images/logo.jpg">
+    <meta property="og:url" content="https://example.com">
+    <meta name="keywords" content="مزون, لباس عروس, دوخت سفارشی, لباس مجلسی, مزون روپا">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Add to head section -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css/style.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ClothingStore",
+      "name": "مزون روپا",
+      "description": "طراحی و دوخت سفارشی لباس عروس، مجلسی و مانتوهای لوکس.",
+      "url": "https://www.example.com",
+      "telephone": "+982112345678",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "خیابان شریعتی، بالاتر از پل رومی، پلاک ۱۲۳",
+        "addressLocality": "تهران",
+        "addressCountry": "IR"
+      },
+      "openingHours": "Sa-We 10:00-18:00"
+    }
+    </script>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" title="بازگشت به صفحه اصلی مزون روپا">
+                    <span class="logo-text">مزون روپا</span>
+                    <span class="logo-icon"><i class="fas fa-ribbon"></i></span>
+                </a>
+            </div>
+            
+      <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" >خانه</a></li>
+                    <li><a href="about.html"class="active">درباره ما</a></li>
+                    <li><a href="portfolio.html">نمونه‌کارها</a></li>
+                    <li><a href="measurement-guide.html">راهنمای اندازه‌گیری</a></li>
+                    <li><a href="order-process.html">فرآیند سفارش</a></li>
+                    <li><a href="faq.html">سوالات متداول</a></li>
+                    <li><a href="contact.html" >تماس با ما</a></li>
+                    <li><a href="terms.html">شرایط و ضوابط</a></li>
+                    <li><a href="blog.html">بلاگ</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" aria-label="باز کردن منو"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>درباره مزون روپا</h1>
+                <p>آشنایی با داستان، ارزش‌ها و تیم خلاق ما</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-video">
+                        <video controls poster="assets/images/studio-poster.jpg">
+                            <source src="assets/images/گواهینامه ها و لوح تقدیر ها/ropa_mezon__675315669.mp4" type="video/mp4">
+                            مرورگر شما از تگ ویدیو پشتیبانی نمی‌کند.
+                        </video>
+                    </div>
+                    <div class="about-text">
+                        <h2>هنر، عشق، و ظرافت</h2>
+                        <p>مزون روپا در سال ۱۳۹۵ با یک رویای بزرگ متولد شد: خلق لباس‌هایی که نه تنها زیبا باشند، بلکه روح و شخصیت صاحب خود را نیز به نمایش بگذارند. ما معتقدیم هر فردی منحصربه‌فرد است و لباس او باید بازتابی از این ویژگی باشد.</p>
+                        <p>در مزون روپا، هر دوخت با دقت و عشق انجام می‌شود. ما از بهترین پارچه‌های ایرانی و بین‌المللی استفاده می‌کنیم و هر مرحله از طراحی تا تولید تحت نظارت دقیق تیم ما قرار دارد.</p>
+                        <p>هدف ما تنها دوخت لباس نیست، بلکه خلق تجربه‌ای منحصربه‌فرد برای هر مشتری است. از اولین جلسه مشاوره تا تحویل نهایی، همراه شما هستیم تا مطمئن شویم نتیجه نهایی کاملاً مطابق با انتظارات و شخصیت شماست.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-bg">
+            <div class="container">
+                <div class="section-title">
+                    <h2>دستاوردهای ما</h2>
+                    <p class="section-subtitle">سال‌ها تلاش و تجربه در خدمت زیبایی شما</p>
+                </div>
+                
+                <div class="achievements-grid">
+                    <div class="achievement-item">
+                        <div class="counter" data-count="  15975">0</div>
+                        <p>مشتری راضی</p>
+                    </div>
+                    <div class="achievement-item">
+                        <div class="counter" data-count="30">0</div>
+                        <p>سال تجربه</p>
+                    </div>
+                    <div class="achievement-item">
+                        <div class="counter" data-count=" 98564">0</div>
+                        <p>لباس دوخته شده</p>
+                    </div>
+                    <div class="achievement-item">
+                        <div class="counter" data-count="  4569">0</div>
+                        <p>طرح اختصاصی</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+               
+        </section>
+
+        <section class="section section-bg">
+            <div class="container">
+                <div class="section-title">
+                    <h2>تاریخچه مزون روپا</h2>
+                    <p class="section-subtitle">از یک کارگاه کوچک تا یک مزون معتبر</p>
+                </div>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">۱۳۹۳</div>
+                        <div class="timeline-content">
+                            <h3>شروع به فعالیت  </h3>
+                            <p>شروع فعالیت با یک کارگاه کوچک در تبریز با 2 خیاط</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">۱۳۹۵</div>
+                        <div class="timeline-content">
+                            <h3>   افتتاح مزون روپا </h3>
+                            <p> شروع به فعالیت رسمی روپا       </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">۱۳۹۸</div>
+                        <div class="timeline-content">
+                            <h3>جایزه بهترین طراحی</h3>
+                            <p>دریافت جایزه بهترین طراح لباس </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">۱۴۰۰</div>
+                        <div class="timeline-content">
+                            <h3>گسترش مزون </h3>
+                            <p>گسترش مزون به بهترین مزون </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">۱۴۰۴</div>
+                        <div class="timeline-content">
+                            <h3>افتتاح وبسایت</h3>
+                            <p>راه‌اندازی وبسایت رسمی و ارائه خدمات آنلاین</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2> مجموعه ما مفتخر به دریافت گواهینامه ها و مدارک بین المللی از سازمان های معتبر خارجی در حوزه مدیریت استراتژیک، کارآفرینی و توسعه کسب وکار است.  </h2>
+                    <p class="section-subtitle">با بیش از ۲۸ سال تجربه درخشان در صنعت مد و دوخت سفارشی</p>
+                </div>
+                
+                <div class="honors-grid">
+                    <div class="honor-card">
+                        <div class="honor-image">
+                            <img src="assets\images\گواهینامه ها و لوح تقدیر ها\تایید شده از سوی Quality Assessment Lia بهعنوان دارنده استاندارد جهانی ارزیابی برند.jpg"alt="لوح تقدیر بهترین طراح لباس عروس ۱۳۹۸">
+                        </div>
+                        <div class="honor-content">
+                            <h3>گواهینامه اعتبارسنجی برند طبق استاندارد ISO 10668:2010   </h3>
+                            <p>  گواهی QAL - استانداردهای مدیریت </p>
+                        </div>
+                    </div>
+                    
+                    <div class="honor-card">
+                        <div class="honor-image">
+                            <img src="assets\images\گواهینامه ها و لوح تقدیر ها\گواهی حضور در یک کنفرانس مدیریتی بین‌المللی با موضوع کسب‌وکار و توسعه اقتصادی.jpg"alt="گواهی حضور در یک کنفرانس مدیریتی بین‌المللی با موضوع کسب‌وکار و توسعه اقتصادی   ">
+                        </div>
+                        <div class="honor-content">
+                            <h3>گواهینامه بین‌المللی طراحی مد</h3>
+                            <p>   اجلاس بین‌المللی مدیریت INIB - ۲۰۲۳ </p>
+                        </div>
+                    </div>
+                    
+                    <div class="honor-card">
+                        <div class="honor-image">
+                            <img src="assets\images\گواهینامه ها و لوح تقدیر ها\۲۰۲۵۰۷۱۶_۱۲۰۹۴۷.jpg" alt="لوح تقدیر طراحی لباس ملی">
+                        </div>
+                        <div class="honor-content">
+                            <h3>   گواهی حضور در ششمین اجلاس بینالمللی مدیریت استراتژیک</h3>
+                            <p>  این گواهی نشاندهندهی تعهد ما به یادگیری و بهروزرسانی دانش در حوزه‌ی کسب‌وکار و مدیریت است. </p>
+                        </div>
+                    </div>
+                    
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+  <footer class="main-footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>درباره مزون روپا</h4>
+                <p>مزون روپا با بیش از ۲۵ سال سابقه در طراحی و دوخت لباس سفارشی زنانه، مفتخر است با بهره‌گیری از بهترین طراحان و خیاطان، لباس‌هایی منحصر به فرد و با کیفیت برای شما عزیزان تولید کند.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/ropa_mezon_?igsh=eGVybHVjanJwaXhm" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://t.me/M_laleh" target="_blank"><i class="fab fa-telegram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>دسترسی سریع</h4>
+                <ul>
+                    <li><a href="about.html">درباره ما</a></li>
+                    <li><a href="portfolio.html">نمونه‌کارها</a></li>
+                    <li><a href="measurement-guide.html">راهنمای اندازه‌گیری</a></li>
+                    <li><a href="faq.html">سوالات متداول</a></li>
+                    <li><a href="terms.html">شرایط و ضوابط</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>پشتیبانی</h4>
+                <ul>
+                    <li><a href="order-process.html">فرآیند سفارش و رزرو</a></li>
+                    <li><a href="contact.html">تماس با ما</a></li>
+                    <li><a href="https://t.me/M_laleh" target="_blank">پشتیبانی تلگرام</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© ۱۴۰۴ تمام حقوق برای مزون روپا محفوظ است.</p>
+        </div>
+    </div>
+</footer>
+    
+    <script src="js/script.js"></script>
+    <script>
+        // شمارنده دستاوردها
+        document.addEventListener('DOMContentLoaded', function() {
+            const counters = document.querySelectorAll('.counter');
+            const speed = 200;
+            
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-count');
+                const count = +counter.innerText;
+                const increment = target / speed;
+                
+                if(count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(updateCounter, 1);
+                } else {
+                    counter.innerText = target;
+                }
+                
+                function updateCounter() {
+                    const count = +counter.innerText;
+                    if(count < target) {
+                        counter.innerText = Math.ceil(count + increment);
+                        setTimeout(updateCounter, 1);
+                    } else {
+                        counter.innerText = target;
+                    }
+                }
+            });
+            
+            // مدیریت ویدیو
+            const video = document.querySelector('video');
+            if(video) {
+                video.addEventListener('play', function() {
+                    video.controls = true;
+                });
+            }
+        });
+    </script>
+</body>
+</html>

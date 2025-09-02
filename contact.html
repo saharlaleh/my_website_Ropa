@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ارتباط با ما | مزون روپا</title>
+    <meta name="description" content="ارتباط مستقیم با مزون روپا از طریق تلگرام. برای مشاوره، تعیین وقت و ثبت سفارش با ما در ارتباط باشید.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* استایل‌های سفارشی برای صفحه ارتباط با ما */
+        .contact-page {
+            background-color: var(--light-gray-bg);
+        }
+        
+        .communication-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .communication-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .communication-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .communication-icon {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            display: inline-block;
+            width: 80px;
+            height: 80px;
+            line-height: 80px;
+            border-radius: 50%;
+            color: white;
+        }
+        
+        .telegram-icon {
+            background-color: #0088cc;
+        }
+        
+        .instagram-icon {
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+        }
+        
+        .whatsapp-icon {
+            background-color: #25D366;
+        }
+        
+        .communication-card h3 {
+            margin-bottom: 15px;
+            color: var(--text-color);
+        }
+        
+        .communication-card p {
+            color: var(--light-text-color);
+            margin-bottom: 20px;
+        }
+        
+        .communication-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: var(--primary-color);
+            color: var(--text-color);
+            border-radius: 5px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 2px solid var(--primary-color);
+        }
+        
+        .communication-btn:hover {
+            background-color: transparent;
+            color: var(--primary-color);
+        }
+        
+        .direct-contact {
+            background-color: white;
+            border-radius: 10px;
+            padding: 40px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .direct-contact h2 {
+            margin-bottom: 20px;
+            color: var(--text-color);
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .contact-info-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .contact-info-item i {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+        }
+        
+        .phone-number {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+        
+        .social-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        .social-fab {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            color: white;
+            font-size: 24px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .social-fab:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .telegram-fab {
+            background-color: #0088cc;
+        }
+        
+        .instagram-fab {
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+        }
+        
+        .whatsapp-fab {
+            background-color: #25D366;
+        }
+        
+        .map-container {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 40px;
+        }
+        
+        .map-container h2 {
+            margin-bottom: 20px;
+            text-align: center;
+            color: var(--text-color);
+        }
+        
+        .map-frame {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .map-frame iframe {
+            width: 100%;
+            height: 400px;
+            border: 0;
+        }
+        
+        .note-box {
+            background-color: #f8f9fa;
+            border-right: 4px solid var(--primary-color);
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 30px;
+        }
+        
+        .note-box h4 {
+            color: var(--text-color);
+            margin-bottom: 10px;
+        }
+
+        .telegram-direct {
+            background-color: #e3f2fd;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            margin: 40px 0;
+            border: 2px dashed #0088cc;
+        }
+        
+        .telegram-direct h3 {
+            color: #0088cc;
+            margin-bottom: 15px;
+        }
+        
+        .telegram-direct p {
+            margin-bottom: 20px;
+            color: #555;
+        }
+        
+        .telegram-username {
+            display: inline-block;
+            background-color: #0088cc;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        
+        /* حالت پاسخگو */
+        @media (max-width: 992px) {
+            .communication-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .communication-card, .direct-contact, .map-container, .telegram-direct {
+                padding: 20px;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+            }
+            
+            .social-buttons {
+                flex-wrap: wrap;
+            }
+            
+            .social-fab {
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body class="contact-page">
+
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo" title="بازگشت به صفحه اصلی مزون روپا">مزون <span>روپا</span></a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">خانه</a></li>
+                    <li><a href="about.html">درباره ما</a></li>
+                    <li><a href="portfolio.html">نمونه‌کارها</a></li>
+                    <li><a href="measurement-guide.html">راهنمای اندازه‌گیری</a></li>
+                    <li><a href="order-process.html">فرآیند سفارش</a></li>
+                    <li><a href="faq.html">سوالات متداول</a></li>
+                    <li><a href="contact.html" class="active">ارتباط با ما</a></li>
+                    <li><a href="terms.html">شرایط و ضوابط</a></li>
+                    <li><a href="blog.html">بلاگ</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" aria-label="باز کردن منو"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>ارتباط با ما</h1>
+                <p>مستقیماً از طریق تلگرام با ما در ارتباط باشید تا در سریع‌ترین زمان پاسخگوی شما باشیم</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="telegram-direct">
+                    <h3><i class="fab fa-telegram-plane"></i> ارتباط مستقیم از طریق تلگرام</h3>
+                    <p>برای ارتباط مستقیم با مدیر مزون و دریافت پاسخ سریع، روی دکمه زیر کلیک کنید:</p>
+                    <div class="telegram-username">@M_laleh</div>
+                    <br>
+                    <a href="https://t.me/M_laleh" class="communication-btn" target="_blank" style="background-color: #0088cc; color: white; border-color: #0088cc;">
+                        <i class="fab fa-telegram-plane"></i> شروع گفتگو در تلگرام
+                    </a>
+                    <p class="note-box" style="margin-top: 20px;">
+                        با کلیک روی دکمه بالا، مستقیماً به پیوی مدیر مزون متصل خواهید شد و می‌توانید پیام خود را ارسال کنید.
+                    </p>
+                </div>
+                
+                <div class="communication-grid">
+                    <div class="communication-card">
+                        <div class="communication-icon telegram-icon">
+                            <i class="fab fa-telegram-plane"></i>
+                        </div>
+                        <h3>ارتباط از طریق تلگرام</h3>
+                        <p>برای دریافت سریع‌ترین پاسخ، مستقیماً از طریق تلگرام با مدیر مزون در ارتباط باشید</p>
+                        <a href="https://t.me/M_laleh" class="communication-btn" target="_blank">
+                            شروع گفتگو در تلگرام
+                        </a>
+                    </div>
+                    
+                    <div class="communication-card">
+                        <div class="communication-icon instagram-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <h3>صفحه اینستاگرام</h3>
+                        <p>از جدیدترین طرح‌ها و نمونه کارهای ما در اینستاگرام دیدن کنید</p>
+                        <a href="https://www.instagram.com/ropa_mezon_?igsh=eGVybHVjanJwaXhm" class="communication-btn" target="_blank">
+                            مشاهده صفحه اینستاگرام
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="direct-contact">
+                    <h2>اطلاعات مستقیم تماس</h2>
+                    <div class="contact-info">
+                        <div class="contact-info-item">
+                            <i class="fas fa-phone"></i>
+                            <span class="phone-number">۰۹۱۲۳۴۵۶۷۸۹</span>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@ropamezon.com</span>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>تبریز، خیابان شریعتی، جنب پارک ملت</span>
+                        </div>
+                    </div>
+                    
+                    <p>برای دریافت پاسخ سریع، پیشنهاد می‌کنیم از طریق تلگرام با ما در ارتباط باشید</p>
+                    
+                    <div class="social-buttons">
+                        <a href="https://t.me/M_laleh" class="social-fab telegram-fab" target="_blank" title="تلگرام">
+                            <i class="fab fa-telegram-plane"></i>
+                        </a>
+                        <a href="https://www.instagram.com/ropa_mezon_?igsh=eGVybHVjanJwaXhm" class="social-fab instagram-fab" target="_blank" title="اینستاگرام">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/989123456789" class="social-fab whatsapp-fab" target="_blank" title="واتس‌اپ">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="note-box">
+                        <h4>توجه:</h4>
+                        <p>با توجه به مشغله کاری، ممکن است نتوانیم به تمام تماس‌های تلفنی پاسخ دهیم. لطفاً برای دریافت پاسخ سریع‌تر از تلگرام استفاده کنید.</p>
+                    </div>
+                </div>
+                
+                <div class="map-container">
+                    <h2>موقعیت مکانی مزون</h2>
+                    <div class="map-frame">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3236.431221375971!2d51.43336781526189!3d35.78964898016935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3f8e06cb3a7908b7%3A0x8633c7c7f7b5b7c7!2sTajrish!5e0!3m2!1sen!2s!4v1620822608453!5m2!1sen!2s" allowfullscreen="" loading="lazy" title="موقعیت مزون روپا روی نقشه"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>درباره مزون روپا</h4>
+                    <p>مزون روپا با بیش از ۲۵ سال سابقه در طراحی و دوخت لباس سفارشی زنانه، مفتخر است با بهره‌گیری از بهترین طراحان و خیاطان، لباس‌هایی منحصر به فرد و با کیفیت برای شما عزیزان تولید کند.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/ropa_mezon_?igsh=eGVybHVjanJwaXhm" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://t.me/M_laleh" target="_blank"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>دسترسی سریع</h4>
+                    <ul>
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="portfolio.html">نمونه‌کارها</a></li>
+                        <li><a href="measurement-guide.html">راهنمای اندازه‌گیری</a></li>
+                        <li><a href="faq.html">سوالات متداول</a></li>
+                        <li><a href="terms.html">شرایط و ضوابط</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>پشتیبانی</h4>
+                    <ul>
+                        <li><a href="order-process.html">فرآیند سفارش و رزرو</a></li>
+                        <li><a href="contact.html">ارتباط با ما</a></li>
+                        <li><a href="https://t.me/M_laleh" target="_blank">پشتیبانی تلگرام</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© ۱۴۰۴ تمام حقوق برای مزون روپا محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

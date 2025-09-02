@@ -1,0 +1,31 @@
+-- ایجاد دیتابیس
+CREATE DATABASE IF NOT EXISTS ropamezon_db CHARACTER SET utf8mb4 COLLATE utf8mb4_persian_ci;
+
+-- استفاده از دیتابیس
+USE ropamezon_db;
+
+-- ایجاد جدول bookings
+CREATE TABLE IF NOT EXISTS bookings (
+    id INT(11) NOT NULL AUTO_INCREMENT,
+    name VARCHAR(255) NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    email VARCHAR(255),
+    service VARCHAR(255) NOT NULL,
+    notes TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_persian_ci;
+
+-- ایجاد جدول users برای مدیریت (در صورت نیاز)
+CREATE TABLE IF NOT EXISTS users (
+    id INT(11) NOT NULL AUTO_INCREMENT,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_persian_ci;
+
+-- درج یک کاربر مدیریت (رمز عبور: admin123)
+INSERT INTO users (username, password, email) 
+VALUES ('admin', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin@ropamezon.com');

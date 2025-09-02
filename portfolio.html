@@ -1,0 +1,3453 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نمونه کارهای مزون روپا | مزون روپا</title>
+    <meta name="description" content="نمونه کارهای مزون روپا - طراحی و دوخت سفارشی لباس با بالاترین کیفیت">
+    
+    <!-- فونت‌ها -->
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #98FF98; /* سبز نعنایی */
+            --text-color: #333;
+            --light-text-color: #666;
+            --background-color: #FFFFFF;
+            --light-gray-bg: #F9F9F9;
+            --border-color: #EAEAEA;
+            --gold-color: #D4AF37;
+            --black-color: #222;
+            --white-color: #fff;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Vazirmatn', sans-serif;
+        }
+
+        body {
+            background-color: var(--light-gray-bg);
+            color: var(--text-color);
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* هدر */
+        .main-header {
+            background: var(--white-color);
+            border-bottom: 1px solid var(--border-color);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .main-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo a {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--text-color);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo i {
+            color: var(--primary-color);
+            margin-left: 10px;
+        }
+
+        .main-nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .main-nav a {
+            font-size: 1rem;
+            font-weight: 400;
+            color: var(--text-color);
+            text-decoration: none;
+            padding-bottom: 5px;
+            border-bottom: 2px solid transparent;
+            transition: var(--transition);
+        }
+
+        .main-nav a.active, .main-nav a:hover {
+            color: var(--text-color);
+            border-bottom-color: var(--primary-color);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .phone-link {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-color);
+            text-decoration: none;
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            font-size: 1.5rem;
+            background: none;
+            border: none;
+        }
+
+        /* صفحه اصلی نمونه‌کارها */
+        .portfolio-page {
+            padding: 80px 0;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--black-color);
+            position: relative;
+            display: inline-block;
+        }
+
+        .page-header h1::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--primary-color);
+        }
+
+        .page-header p {
+            font-size: 1.1rem;
+            color: var(--light-text-color);
+            max-width: 600px;
+            margin: 20px auto 0;
+        }
+
+        /* کنترل‌های فیلتر و جستجو */
+        .portfolio-controls {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .search-box {
+            display: flex;
+            max-width: 500px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .search-box input {
+            flex: 1;
+            padding: 12px 20px;
+            border: 1px solid var(--border-color);
+            border-radius: 4px 0 0 4px;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .search-box input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        .search-box button {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 0 20px;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .search-box button:hover {
+            background-color: #7ad67a;
+        }
+
+        .filter-controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .filter-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .filter-group label {
+            font-size: 0.9rem;
+            color: var(--light-text-color);
+        }
+
+        .filter-group select {
+            padding: 8px 12px;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .filter-group select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        #resetFilters {
+            background-color: #f0f0f0;
+            color: var(--text-color);
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        #resetFilters:hover {
+            background-color: #e0e0e0;
+        }
+
+        /* گالری */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .portfolio-item {
+            background: var(--white-color);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .portfolio-image {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            display: block;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .portfolio-image:hover {
+            transform: scale(1.02);
+        }
+
+        .portfolio-content {
+            padding: 20px;
+        }
+
+        .portfolio-content h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--black-color);
+        }
+
+        .portfolio-content p {
+            color: var(--light-text-color);
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .portfolio-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .portfolio-tag {
+            background-color: #f0f0f0;
+            color: var(--text-color);
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+
+        /* مودال */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            z-index: 1000;
+            overflow-y: auto;
+            padding: 20px;
+        }
+
+        .modal-content {
+            background-color: var(--white-color);
+            max-width: 900px;
+            margin: 50px auto;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+            animation: modalFadeIn 0.3s ease;
+        }
+
+        @keyframes modalFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-header {
+            padding: 15px 20px;
+            background-color: var(--primary-color);
+            color: var(--white-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--white-color);
+        }
+
+        .close-modal {
+            background: none;
+            border: none;
+            color: var(--white-color);
+            font-size: 24px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .close-modal:hover {
+            transform: rotate(90deg);
+        }
+
+        .modal-body {
+            display: flex;
+            flex-direction: column;
+        }
+
+        @media (min-width: 992px) {
+            .modal-body {
+                flex-direction: row;
+            }
+        }
+
+        .modal-image-container {
+            flex: 1;
+            min-height: 400px;
+            background-color: #f5f5f5;
+        }
+
+        .modal-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .modal-details {
+            flex: 1;
+            padding: 30px;
+        }
+
+        .modal-description {
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .modal-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .modal-tag {
+            background-color: var(--light-gray-bg);
+            color: var(--text-color);
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+
+        .modal-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .telegram-btn, .phone-btn {
+            padding: 12px 20px;
+            border-radius: 4px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: var(--transition);
+            flex: 1;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .telegram-btn {
+            background-color: #0088cc;
+            color: white;
+        }
+
+        .phone-btn {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .telegram-btn:hover, .phone-btn:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+
+        .action-buttons i {
+            font-size: 18px;
+        }
+
+        .info-text {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            border-right: 4px solid var(--primary-color);
+        }
+
+        .info-text p {
+            color: var(--light-text-color);
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        .no-results {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 40px;
+            background-color: var(--white-color);
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        .no-results i {
+            font-size: 3rem;
+            color: var(--light-text-color);
+            margin-bottom: 20px;
+        }
+
+        .no-results h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: var(--text-color);
+        }
+
+        .no-results p {
+            color: var(--light-text-color);
+        }
+
+        /* رسپانسیو */
+        @media (max-width: 1200px) {
+            .portfolio-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+        }
+
+        @media (max-width: 992px) {
+            .main-nav {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 70%;
+                height: 100vh;
+                background-color: var(--white-color);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                transition: right 0.4s ease-in-out;
+                box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+            }
+
+            .main-nav.active {
+                right: 0;
+            }
+            
+            .main-nav ul {
+                flex-direction: column;
+                gap: 40px;
+                text-align: center;
+            }
+
+            .main-nav a {
+                font-size: 1.2rem;
+            }
+
+            .hamburger {
+                display: block;
+                z-index: 1001;
+            }
+
+            .page-header h1 {
+                font-size: 2.5rem;
+            }
+
+            .portfolio-page {
+                padding: 60px 0;
+            }
+
+            .filter-controls {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .filter-group {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .modal-body {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .portfolio-grid {
+                grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+                gap: 20px;
+            }
+
+            .modal-content {
+                margin: 20px auto;
+            }
+
+            .modal-image-container {
+                min-height: 300px;
+            }
+
+            .portfolio-controls {
+                flex-direction: column;
+            }
+
+            .action-buttons {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- هدر -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" title="بازگشت به صفحه اصلی مزون روپا">
+                    <span>مزون روپا</span>
+                    <i class="fas fa-ribbon"></i>
+                </a>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">خانه</a></li>
+                    <li><a href="about.html">درباره ما</a></li>
+                    <li><a href="portfolio.html" class="active">نمونه‌کارها</a></li>
+                    <li><a href="measurement-guide.html">راهنمای اندازه‌گیری</a></li>
+                    <li><a href="order-process.html">فرآیند سفارش</a></li>
+                    <li><a href="faq.html"> سوالات متداول</a></li>
+                    <li><a href="contact.html">تماس با ما</a></li>
+                    <li><a href="blog.html">بلاگ</a></li>
+                </ul>
+            </nav>
+            
+            <button class="hamburger" aria-label="منوی موبایل">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+     <!-- محتوای اصلی -->
+    <main class="portfolio-page">
+        <div class="container">
+            <div class="page-header">
+                <h1>نمونه کارهای مزون روپا</h1>
+                <p>طراحی و دوخت سفارشی لباس با بالاترین کیفیت و جدیدترین مدل‌ها</p>
+            </div>
+
+            <!-- فیلتر و جستجو -->
+            <div class="portfolio-controls">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="جستجو در نمونه کارها...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="filter-controls">
+                    <div class="filter-group">
+                        <label for="typeFilter">نوع لباس:</label>
+                        <select id="typeFilter">
+                            <option value="all">همه انواع</option>
+                            <option value="wedding">لباس عروس</option>
+                            <option value="engagement">لباس عقد و نامزدی</option>
+                            <option value="evening">لباس شب</option>
+                            <option value="manto">مانتو و کت</option>
+                            <option value="shirt">پیراهن مجلسی</option>
+                            <option value="coat-skirt">کت و دامن مجلسی و رسمی</option>
+                            <option value="one-piece">سرهم</option>
+                            <option value="coat-pants">کت و شلوار زنانه</option>
+                        </select>
+                    </div>
+                    
+                    <button id="resetFilters" class="btn btn-secondary">حذف فیلترها</button>
+                </div>
+            </div>
+            <!-- گالری نمونه‌کارها -->
+            <section class="portfolio-grid" id="portfolioGrid">
+                <!-- لباس عروس -->
+                <!-- کارت 1 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_002.jpg" alt="لباس عروس مدل شاینا" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل شاینا</h3>
+                        <p>لباس عروس تمام دانتل با دامن پفی و دنباله‌ی بلند، مناسب برای مراسم عقد و عروسی مجلل.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 2 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_003.jpg" alt="لباس عروس مدل رویال" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل رویال</h3>
+                        <p>لباس عروس با تورهای ظریف و تزیینات کریستالی، مناسب برای مراسم عروسی لوکس.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 3 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_004.jpg" alt="لباس عروس مدل کلاسیک" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل کلاسیک</h3>
+                        <p>لباس عروس ساده و شیک با طراحی کلاسیک و پارچه‌های باکیفیت.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 4 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_005.jpg" alt="لباس عروس مدل مدرن" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل مدرن</h3>
+                        <p>لباس عروس با طراحی مدرن و خطوط هندسی خاص، مناسب برای سلیقه‌های امروزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 5 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_006.jpg" alt="لباس عروس مدل پرنسسی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل پرنسسی</h3>
+                        <p>لباس عروس با دامن پفی و تزیینات ظریف، مناسب برای عروس‌های پرنسسی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 6 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_007.jpg" alt="لباس عروس مدل زمستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل زمستانی</h3>
+                        <p>لباس عروس با پارچه‌های گرم و تزیینات زمستانی، مناسب برای فصل سرما.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 7 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_008.jpg" alt="لباس عروس مدل ساحلی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل ساحلی</h3>
+                        <p>لباس عروس سبک و راحت با طراحی مناسب برای مراسم ساحلی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 8 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_009.jpg" alt="لباس عروس مدل بهاری" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل بهاری</h3>
+                        <p>لباس عروس با رنگ‌های ملایم و طراحی مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 9 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_010.jpg" alt="لباس عروس مدل اروپایی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل اروپایی</h3>
+                        <p>لباس عروس با طراحی اروپایی و پارچه‌های لوکس.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 10 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_011.jpg" alt="لباس عروس مدل پاییزی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل پاییزی</h3>
+                        <p>لباس عروس با رنگ‌های پاییزی و طراحی خاص فصل.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 11 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_012.jpg" alt="لباس عروس مدل بلند" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل بلند</h3>
+                        <p>لباس عروس با دنباله بلند و تزیینات زمستانی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 12 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_014.jpg" alt="لباس عروس مدل گلدار" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل گلدار</h3>
+                        <p>لباس عروس با طرح گل و تزیینات ظریف بهاری.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 13 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_015.jpg" alt="لباس عروس مدل ساده" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل ساده</h3>
+                        <p>لباس عروس ساده و شیک با طراحی مینیمال.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 14 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_017.jpg" alt="لباس عروس مدل مخمل" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل مخمل</h3>
+                        <p>لباس عروس با پارچه مخمل و تزیینات پاییزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 15 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_018.jpg" alt="لباس عروس مدل زمستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل زمستانی ویژه</h3>
+                        <p>لباس عروس با طراحی خاص و مناسب فصل زمستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 16 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_019.jpg" alt="لباس عروس مدل رمانتیک" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل رمانتیک</h3>
+                        <p>لباس عروس با طراحی رمانتیک و تزیینات ظریف.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 17 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_020.jpg" alt="لباس عروس مدل تابستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل تابستانی</h3>
+                        <p>لباس عروس سبک و خنک با طراحی مناسب تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 18 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_024.jpg" alt="لباس عروس مدل پاییزی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل پاییزی ویژه</h3>
+                        <p>لباس عروس با رنگ‌های گرم پاییزی و طراحی خاص.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 19 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_022.jpg" alt="لباس عروس مدل زمستانی لوکس" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل زمستانی لوکس</h3>
+                        <p>لباس عروس با پارچه‌های گرم و تزیینات لوکس زمستانی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 20 -->
+                <div class="portfolio-item" data-type="wedding">
+                    <img src="assets/images/wedding/wedding_0026.jpg" alt="لباس عروس مدل بهاری ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عروس مدل بهاری ویژه</h3>
+                        <p>لباس عروس با طراحی خاص و مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عروس</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- لباس شب -->
+                <!-- کارت 21 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_001.jpg" alt="لباس شب مدل کلاسیک" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل کلاسیک</h3>
+                        <p>لباس شب با طراحی کلاسیک و پارچه‌های باکیفیت، مناسب برای مهمانی‌های رسمی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 22 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_002.jpg" alt="لباس شب مدل مدرن" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل مدرن</h3>
+                        <p>لباس شب با طراحی مدرن و خطوط هندسی خاص، مناسب برای سلیقه‌های امروزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- کارت 23 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_0030.jpg" alt="لباس شب مدل مدرن" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل پرنسسی</h3>
+                        <p>لباس شب با دامن پفی و تزیینات ظریف، مناسب برای مهمانی‌های مجلل.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- کارت 24 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_004.jpg" alt="لباس شب مدل زمستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل زمستانی</h3>
+                        <p>لباس شب با پارچه‌های گرم و تزیینات زمستانی، مناسب برای فصل سرما.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 25 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_005.jpg" alt="لباس شب مدل ساحلی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل ساحلی</h3>
+                        <p>لباس شب سبک و راحت با طراحی مناسب برای مهمانی‌های ساحلی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 26 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_006.jpg" alt="لباس شب مدل بهاری" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل بهاری</h3>
+                        <p>لباس شب با رنگ‌های ملایم و طراحی مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 27 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_007.jpg" alt="لباس شب مدل اروپایی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل اروپایی</h3>
+                        <p>لباس شب با طراحی اروپایی و پارچه‌های لوکس.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 28 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_008.jpg" alt="لباس شب مدل پاییزی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل پاییزی</h3>
+                        <p>لباس شب با رنگ‌های پاییزی و طراحی خاص فصل.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 29 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_009.jpg" alt="لباس شب مدل بلند" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل بلند</h3>
+                        <p>لباس شب با دنباله بلند و تزیینات زمستانی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 30 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_010.jpg" alt="لباس شب مدل گلدار" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل گلدار</h3>
+                        <p>لباس شب با طرح گل و تزیینات ظریف بهاری.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 31 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_011.jpg" alt="لباس شب مدل ساده" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل ساده</h3>
+                        <p>لباس شب ساده و شیک با طراحی مینیمال.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 32 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_012.jpg" alt="لباس شب مدل مخمل" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل مخمل</h3>
+                        <p>لباس شب با پارچه مخمل و تزیینات پاییزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 33 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_013.jpg" alt="لباس شب مدل زمستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل زمستانی ویژه</h3>
+                        <p>لباس شب با طراحی خاص و مناسب فصل زمستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 34 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_014.jpg" alt="لباس شب مدل رمانتیک" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل رمانتیک</h3>
+                        <p>لباس شب با طراحی رمانتیک و تزیینات ظریف.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 35 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_015.jpg" alt="لباس شب مدل تابستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل تابستانی</h3>
+                        <p>لباس شب سبک و خنک با طراحی مناسب تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 36 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_016.jpg" alt="لباس شب مدل پاییزی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل پاییزی ویژه</h3>
+                        <p>لباس شب با رنگ‌های گرم پاییزی و طراحی خاص.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 37 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_017.jpg" alt="لباس شب مدل زمستانی لوکس" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل زمستانی لوکس</h3>
+                        <p>لباس شب با پارچه‌های گرم و تزیینات لوکس زمستانی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 38 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_018.jpg" alt="لباس شب مدل بهاری ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل بهاری ویژه</h3>
+                        <p>لباس شب با طراحی خاص و مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 39 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_019.jpg" alt="لباس شب مدل کلاسیک ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل کلاسیک ویژه</h3>
+                        <p>لباس شب با طراحی کلاسیک و پارچه‌های باکیفیت، مناسب برای مهمانی‌های رسمی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 40 -->
+                <div class="portfolio-item" data-type="evening">
+                    <img src="assets/images/لباس%20شب/shab_020.jpg" alt="لباس شب مدل مدرن ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس شب مدل مدرن ویژه</h3>
+                        <p>لباس شب با طراحی مدرن و خطوط هندسی خاص، مناسب برای سلیقه‌های امروزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس شب</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+                 <!-- مانتو و کت -->
+                <!-- کارت 1 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/ropa_mezon__20220615_p_2861283481961549335_1_2861283481961549335.webp" alt="مانتو مدل کلاسیک" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو مدل کلاسیک</h3>
+                        <p>مانتو با طراحی کلاسیک و پارچه‌های باکیفیت، مناسب برای روزمره و مجالس.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 2 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/ropa_mezon__20241210_p_3520044590287773856_1_3520044572554171868.webp" alt="مانتو مدل مدرن" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو مدل مدرن</h3>
+                        <p>مانتو با طراحی مدرن و خطوط هندسی خاص، مناسب برای سلیقه‌های امروزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 3 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/ropa_mezon__20250118_p_3548373073812077207_1_3548373063385158614.webp" alt="مانتو مدل زمستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو مدل زمستانی</h3>
+                        <p>مانتو با پارچه‌های گرم و تزیینات زمستانی، مناسب برای فصل سرما.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 4 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/ropa_mezon__20250515_p_3633159694545298895_1_3633159683254113092.webp" alt="مانتو مدل بهاری" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو مدل بهاری</h3>
+                        <p>مانتو با رنگ‌های ملایم و طراحی مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 5 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/کالکشن بهاره مانتو کوتاه روزمره.jpg" alt="مانتو کوتاه بهاری" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو کوتاه بهاری</h3>
+                        <p>مانتو کوتاه با طراحی مناسب فصل بهار و روزمره.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">روزمره</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 6 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/کت بلند  سنگدوزی سبز رنگ مناسب مجالس.webp" alt="کت بلند سنگدوزی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت بلند سنگدوزی</h3>
+                        <p>کت بلند با تزیینات سنگدوزی سبز رنگ، مناسب برای مجالس.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت</span>
+                            <span class="portfolio-tag">مجلسی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 7 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/کت رسمی و مناسب روزمره ـ007.jpg" alt="کت رسمی روزمره" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت رسمی روزمره</h3>
+                        <p>کت رسمی با طراحی مناسب برای استفاده روزمره.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">روزمره</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 8 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/کت ساده شطرنجی مناسب تابستان و بیشتر برای بهار.jpg" alt="کت شطرنجی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت شطرنجی</h3>
+                        <p>کت ساده با طرح شطرنجی مناسب تابستان و بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت</span>
+                            <span class="portfolio-tag">روزمره</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 9 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/کت سنگدوزیـمجالسـ005.jpg" alt="کت سنگدوزی مجالس" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت سنگدوزی مجالس</h3>
+                        <p>کت با تزیینات سنگدوزی مناسب مجالس و مراسمات.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت</span>
+                            <span class="portfolio-tag">مجلسی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 10 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/کت سنگدوزیـمجالسـ006.jpg" alt="کت سنگدوزی مجالس" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت سنگدوزی مجالس</h3>
+                        <p>کت با تزیینات سنگدوزی مناسب مجالس و مراسمات.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت</span>
+                            <span class="portfolio-tag">مجلسی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 11 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو  بلند مناسب تابستان.webp" alt="مانتو بلند تابستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو بلند تابستانی</h3>
+                        <p>مانتو بلند با طراحی مناسب فصل تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">روزمره</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 12 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو بلند ساده مناسب تابستان و روزمره.jpg" alt="مانتو بلند ساده" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو بلند ساده</h3>
+                        <p>مانتو بلند ساده مناسب تابستان و روزمره.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">روزمره</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 13 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو بلند سنگدوزی مناسب یشتر برای مراسمات و محلس.jpg" alt="مانتو بلند سنگدوزی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو بلند سنگدوزی</h3>
+                        <p>مانتو بلند با تزیینات سنگدوزی مناسب مراسمات و مجالس.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">مجلسی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 14 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو بلند صورتی آستین پاپیون مناسب بهار  و همچنین برای تابستان روزمره.jpg" alt="مانتو بلند صورتی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو بلند صورتی</h3>
+                        <p>مانتو بلند صورتی با آستین پاپیون مناسب بهار و تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">روزمره</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 15 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو بلند مناسب روزمرهـ009مناسب تابستان.jpg" alt="مانتو بلند روزمره" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو بلند روزمره</h3>
+                        <p>مانتو بلند مناسب روزمره و فصل تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">روزمره</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 16 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو بلند مناسب مناسب تابستان روزمره 010.jpg" alt="مانتو بلند تابستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو بلند تابستانی</h3>
+                        <p>مانتو بلند مناسب تابستان و استفاده روزمره.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">روزمره</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 17 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو روزمرهـ مناسب تابستان 004.jpg" alt="مانتو روزمره تابستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو روزمره تابستانی</h3>
+                        <p>مانتو مناسب روزمره و فصل تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">روزمره</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 18 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو ساده برای روزمره.jpg" alt="مانتو ساده روزمره" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو ساده روزمره</h3>
+                        <p>مانتو ساده و شیک مناسب استفاده روزمره.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">روزمره</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 19 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو ساده بلند مناسب تابستان.jpg" alt="مانتو ساده بلند" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو ساده بلند</h3>
+                        <p>مانتو ساده بلند مناسب فصل تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">روزمره</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 20 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو ساده بلند مناسب روزمره 11.jpg" alt="مانتو ساده بلند روزمره" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو ساده بلند روزمره</h3>
+                        <p>مانتو ساده بلند مناسب استفاده روزمره.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">روزمره</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 21 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو ساده بلند مناسب روزمره رنگش زرشکی است تقریبا.jpg" alt="مانتو بلند زرشکی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو بلند زرشکی</h3>
+                        <p>مانتو ساده بلند به رنگ زرشکی مناسب روزمره.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">روزمره</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 22 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو سنگدوزی بیشتر مناسب محالس و مراسمات و کمتر مناسب روزمره.webp" alt="مانتو سنگدوزی مجلسی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو سنگدوزی مجلسی</h3>
+                        <p>مانتو با تزیینات سنگدوزی مناسب مجالس و مراسمات.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">مجلسی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 23 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو سنگدوزی مناسب بهار.jpg" alt="مانتو سنگدوزی بهاری" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو سنگدوزی بهاری</h3>
+                        <p>مانتو با تزیینات سنگدوزی مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">مجلسی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 24 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو سنگدوزی مناسب روزمره.jpg" alt="مانتو سنگدوزی روزمره" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو سنگدوزی روزمره</h3>
+                        <p>مانتو با تزیینات سنگدوزی مناسب استفاده روزمره.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">روزمره</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 25 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو سنگدوزی مناسب مجالس و مراسمات.jpg" alt="مانتو سنگدوزی مجالس" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو سنگدوزی مجالس</h3>
+                        <p>مانتو با تزیینات سنگدوزی مناسب مجالس و مراسمات.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">مجلسی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 26 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو سنگدوزی و جواهر دوزی مناسب مجالس بیشتر.jpg" alt="مانتو سنگدوزی و جواهر دوزی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو سنگدوزی و جواهر دوزی</h3>
+                        <p>مانتو با تزیینات سنگدوزی و جواهر دوزی مناسب مجالس.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">مجلسی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 27 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو سنگدوزی و نقاشی روی پارچه بیشتر برای مجالصس.jpg" alt="مانتو سنگدوزی و نقاشی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو سنگدوزی و نقاشی</h3>
+                        <p>مانتو با تزیینات سنگدوزی و نقاشی روی پارچه مناسب مجالس.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">مجلسی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 28 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو سنگدوزیـ002 مناسب بهار و تابستان ـمجلسیـ رسمی.jpg" alt="مانتو سنگدوزی بهاری" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو سنگدوزی بهاری</h3>
+                        <p>مانتو با تزیینات سنگدوزی مناسب بهار و تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">مجلسی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 29 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتو سنگدوی مناسب هم روزمره و هم فکر کنم مناسب مجالس هم  است.webp" alt="مانتو سنگدوزی چند منظوره" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو سنگدوزی چند منظوره</h3>
+                        <p>مانتو با تزیینات سنگدوزی مناسب هم روزمره و هم مجالس.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">چند منظوره</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 30 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتوبلند سنگدوزی پروانه مناسب روزمره و حتی  مناسب تابستان مراسمات.jpg" alt="مانتو بلند سنگدوزی پروانه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو بلند سنگدوزی پروانه</h3>
+                        <p>مانتو بلند با تزیینات سنگدوزی پروانه مناسب روزمره و مراسمات.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">چند منظوره</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 31 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مانتوکوتاه مناسب  مانتو مناسب تابستان و بهار روزمره.jpg" alt="مانتو کوتاه بهاری" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو کوتاه بهاری</h3>
+                        <p>مانتو کوتاه مناسب فصل بهار و تابستان برای استفاده روزمره.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">روزمره</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 32 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مناسب بهار و تابستان کتـ ـرسمی 001.jpg" alt="کت رسمی بهاری" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت رسمی بهاری</h3>
+                        <p>کت رسمی مناسب فصل بهار و تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 33 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مناسب تابستان مانتو رسمیـ003.jpg" alt="مانتو رسمی تابستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو رسمی تابستانی</h3>
+                        <p>مانتو رسمی مناسب فصل تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 34 -->
+                <div class="portfolio-item" data-type="manto">
+                    <img src="assets/images/مانتو و کت/مناسب تابستان مانتو روزمرهـ008.jpg" alt="مانتو روزمره تابستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>مانتو روزمره تابستانی</h3>
+                        <p>مانتو مناسب روزمره و فصل تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">مانتو</span>
+                            <span class="portfolio-tag">روزمره</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- لباس عقد و نامزدی -->
+                <!-- کارت 41 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20عقد%20(5).jpg" alt="لباس عقد مدل کلاسیک" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عقد مدل کلاسیک</h3>
+                        <p>لباس عقد با طراحی کلاسیک و پارچه‌های باکیفیت، مناسب برای مراسم عقد.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عقد</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 42 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20نامزدی%20(6).jpg" alt="لباس نامزدی مدل مدرن" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس نامزدی مدل مدرن</h3>
+                        <p>لباس نامزدی با طراحی مدرن و خطوط هندسی خاص، مناسب برای مراسم نامزدی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس نامزدی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 43 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20نامزدی%20(7).jpg" alt="لباس نامزدی مدل پرنسسی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس نامزدی مدل پرنسسی</h3>
+                        <p>لباس نامزدی با دامن پفی و تزیینات ظریف، مناسب برای مراسم نامزدی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس نامزدی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 44 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20بله%20برون%20(3).jpg" alt="لباس بله برون مدل زمستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس بله برون مدل زمستانی</h3>
+                        <p>لباس بله برون با پارچه‌های گرم و تزیینات زمستانی، مناسب برای فصل سرما.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس بله برون</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 45 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20عقد%20(6).jpg" alt="لباس عقد مدل ساحلی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عقد مدل ساحلی</h3>
+                        <p>لباس عقد سبک و راحت با طراحی مناسب برای مراسم ساحلی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عقد</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 46 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20عقد%20(7).jpg" alt="لباس عقد مدل بهاری" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عقد مدل بهاری</h3>
+                        <p>لباس عقد با رنگ‌های ملایم و طراحی مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عقد</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 47 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20عقد%20(8).jpg" alt="لباس عقد مدل اروپایی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عقد مدل اروپایی</h3>
+                        <p>لباس عقد با طراحی اروپایی و پارچه‌های لوکس.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عقد</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 48 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20نامزدی%20(8).jpg" alt="لباس نامزدی مدل پاییزی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس نامزدی مدل پاییزی</h3>
+                        <p>لباس نامزدی با رنگ‌های پاییزی و طراحی خاص فصل.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس نامزدی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 49 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20بله%20برون%20(2).jpg" alt="لباس بله برون مدل بلند" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس بله برون مدل بلند</h3>
+                        <p>لباس بله برون با دنباله بلند و تزیینات زمستانی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس بله برون</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 50 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20بله%20برون%20(2).webp" alt="لباس بله برون مدل گلدار" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس بله برون مدل گلدار</h3>
+                        <p>لباس بله برون با طرح گل و تزیینات ظریف بهاری.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس بله برون</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 51 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20بله%20برون.jpg" alt="لباس بله برون مدل ساده" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس بله برون مدل ساده</h3>
+                        <p>لباس بله برون ساده و شیک با طراحی مینیمال.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس بله برون</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 52 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20بله%20برون.webp" alt="لباس بله برون مدل مخمل" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس بله برون مدل مخمل</h3>
+                        <p>لباس بله برون با پارچه مخمل و تزیینات پاییزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس بله برون</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 53 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20عقد%20(2).jpg" alt="لباس عقد مدل زمستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عقد مدل زمستانی ویژه</h3>
+                        <p>لباس عقد با طراحی خاص و مناسب فصل زمستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عقد</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 54 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20عقد%20(3).jpg" alt="لباس عقد مدل رمانتیک" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عقد مدل رمانتیک</h3>
+                        <p>لباس عقد با طراحی رمانتیک و تزیینات ظریف.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عقد</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 55 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20عقد%20(4).jpg" alt="لباس عقد مدل تابستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عقد مدل تابستانی</h3>
+                        <p>لباس عقد سبک و خنک با طراحی مناسب تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عقد</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 56 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20عقد%20.jpg" alt="لباس عقد مدل پاییزی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عقد مدل پاییزی ویژه</h3>
+                        <p>لباس عقد با رنگ‌های گرم پاییزی و طراحی خاص.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عقد</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 57 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20عقد.webp" alt="لباس عقد مدل کلاسیک ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس عقد مدل کلاسیک ویژه</h3>
+                        <p>لباس عقد با طراحی کلاسیک و پارچه‌های باکیفیت، مناسب برای مراسم عقد.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس عقد</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 58 -->
+                <div class="portfolio-item" data-type="engagement">
+                    <img src="assets/images/لباس%20نامزدی%20و%20عقد/لباس%20نامزدی%20(2).jpg" alt="لباس نامزدی مدل مدرن ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس نامزدی مدل مدرن ویژه</h3>
+                        <p>لباس نامزدی با طراحی مدرن و خطوط هندسی خاص، مناسب برای سلیقه‌های امروزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">لباس نامزدی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- پیراهن زنانه -->
+                <!-- کارت 59 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/002.jpg" alt="پیراهن زنانه مدل کلاسیک" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل کلاسیک</h3>
+                        <p>پیراهن زنانه با طراحی کلاسیک و پارچه‌های باکیفیت، مناسب برای مهمانی‌های رسمی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 60 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ab504233c669274450d149194c73ac43.jpg" alt="پیراهن زنانه مدل مدرن" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل مدرن</h3>
+                        <p>پیراهن زنانه با طراحی مدرن و خطوط هندسی خاص، مناسب برای سلیقه‌های امروزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 61 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/c4e52ae00ee3430d857251582a9dd788.jpg" alt="پیراهن زنانه مدل تابستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل تابستانی</h3>
+                        <p>پیراهن زنانه سبک و خنک با طراحی مناسب تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 62 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ea66d48400ea416e31cb270008cac059.jpg" alt="پیراهن زنانه مدل بهاری" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل بهاری</h3>
+                        <p>پیراهن زنانه با رنگ‌های ملایم و طراحی مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 63 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20231101_p_3226300113974155496_1_3226300109947522855.webp" alt="پیراهن زنانه مدل اروپایی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل اروپایی</h3>
+                        <p>پیراهن زنانه با طراحی اروپایی و پارچه‌های لوکس.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 64 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20231108_p_3231580219374762952_1_3231580214391926106.webp" alt="پیراهن زنانه مدل پاییزی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل پاییزی</h3>
+                        <p>پیراهن زنانه با رنگ‌های پاییزی و طراحی خاص فصل.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 65 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20240610_p_3387218220741049944_1_3387218220741049944.webp" alt="پیراهن زنانه مدل گلدار" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل گلدار</h3>
+                        <p>پیراهن زنانه با طرح گل و تزیینات ظریف بهاری.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 66 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20240712_p_3410067457954560880_1_3410067451344536104.webp" alt="پیراهن زنانه مدل ساده" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل ساده</h3>
+                        <p>پیراهن زنانه ساده و شیک با طراحی مینیمال.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">اداری</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 67 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20240902_p_3448373251816846700_1_3448373244753694018.webp" alt="پیراهن زنانه مدل مخمل" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل مخمل</h3>
+                        <p>پیراهن زنانه با پارچه مخمل و تزیینات پاییزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 68 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20240920_p_3461369573780034936_1_3461369562304450193.webp" alt="پیراهن زنانه مدل زمستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل زمستانی ویژه</h3>
+                        <p>پیراهن زنانه با طراحی خاص و مناسب فصل زمستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 69 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20241005_p_3472236730541756102_2_3472236720030852010.webp" alt="پیراهن زنانه مدل رمانتیک" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل رمانتیک</h3>
+                        <p>پیراهن زنانه با طراحی رمانتیک و تزیینات ظریف.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 70 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20241012_p_3477303305431069486_2_3477303300649415949.webp" alt="پیراهن زنانه مدل تابستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل تابستانی</h3>
+                        <p>پیراهن زنانه سبک و خنک با طراحی مناسب تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 71 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20241126_p_3509891624025086296_1_3509891610376843900.webp" alt="پیراهن زنانه مدل پاییزی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل پاییزی ویژه</h3>
+                        <p>پیراهن زنانه با رنگ‌های گرم پاییزی و طراحی خاص.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 72 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20241128_p_3511359291676200164_1_3511359275888988882.webp" alt="پیراهن زنانه مدل زمستانی لوکس" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل زمستانی لوکس</h3>
+                        <p>پیراهن زنانه با پارچه‌های گرم و تزیینات لوکس زمستانی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 73 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20241204_p_3515709283224374071_1_3515709265709015047.webp" alt="پیراهن زنانه مدل بهاری ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل بهاری ویژه</h3>
+                        <p>پیراهن زنانه با طراحی خاص و مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 74 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20241216_p_3524453330495565536_1_3524453316948101383.webp" alt="پیراهن زنانه مدل کلاسیک ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل کلاسیک ویژه</h3>
+                        <p>پیراهن زنانه با طراحی کلاسیک و پارچه‌های باکیفیت، مناسب برای مهمانی‌های رسمی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 75 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20241231_p_3535333490354741666_1_3535333473610964071.webp" alt="پیراهن زنانه مدل مدرن ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل مدرن ویژه</h3>
+                        <p>پیراهن زنانه با طراحی مدرن و خطوط هندسی خاص، مناسب برای سلیقه‌های امروزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 76 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20250113_p_3544764578302903332_1_3544764560393216335.webp" alt="پیراهن زنانه مدل تابستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل تابستانی ویژه</h3>
+                        <p>پیراهن زنانه سبک و خنک با طراحی مناسب تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 77 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20250205_p_3561433071408497521_3_3561433057181515662.webp" alt="پیراهن زنانه مدل پاییزی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل پاییزی ویژه</h3>
+                        <p>پیراهن زنانه با رنگ‌های گرم پاییزی و طراحی خاص.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 78 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20250329_p_3599117369234099736_1_3599117356290277957.webp" alt="پیراهن زنانه مدل زمستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل زمستانی ویژه</h3>
+                        <p>پیراهن زنانه با طراحی خاص و مناسب فصل زمستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 79 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20250410_p_3607781608261917362_1_3607781593531292265.webp" alt="پیراهن زنانه مدل بهاری ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل بهاری ویژه</h3>
+                        <p>پیراهن زنانه با طراحی خاص و مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 80 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20250525_p_3640416523012762768_1_3640416510656277771.webp" alt="پیراهن زنانه مدل کلاسیک ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل کلاسیک ویژه</h3>
+                        <p>پیراهن زنانه با طراحی کلاسیک و پارچه‌های باکیفیت، مناسب برای مهمانی‌های رسمی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 81 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20250529_p_3643339888182526108_1_3643339877495535004.webp" alt="پیراهن زنانه مدل مدرن ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل مدرن ویژه</h3>
+                        <p>پیراهن زنانه با طراحی مدرن و خطوط هندسی خاص، مناسب برای سلیقه‌های امروزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 82 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20250604_p_3647681747948220516_1_3647681739148749214.webp" alt="پیراهن زنانه مدل تابستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل تابستانی ویژه</h3>
+                        <p>پیراهن زنانه سبک و خنک با طراحی مناسب تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 83 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20250630_p_3666463480642479052_1_3666463471264052050.webp" alt="پیراهن زنانه مدل پاییزی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل پاییزی ویژه</h3>
+                        <p>پیراهن زنانه با رنگ‌های گرم پاییزی و طراحی خاص.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 84 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20250727_p_3686045151609332931_1_3686045145150246060.webp" alt="پیراهن زنانه مدل زمستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل زمستانی ویژه</h3>
+                        <p>پیراهن زنانه با طراحی خاص و مناسب فصل زمستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 85 -->
+                <div class="portfolio-item" data-type="shirt">
+                    <img src="assets/images/پیراهن%20زنانه/ropa_mezon__20250730_p_3688193488108839022_1_3688193478000515106.webp" alt="پیراهن زنانه مدل بهاری ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>پیراهن زنانه مدل بهاری ویژه</h3>
+                        <p>پیراهن زنانه با طراحی خاص و مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">پیراهن مجلسی</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- لباس سرهم -->
+                <!-- کارت 86 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/001.jpg" alt="لباس سرهم مدل کلاسیک" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل کلاسیک</h3>
+                        <p>لباس سرهم با طراحی کلاسیک و پارچه‌های باکیفیت، مناسب برای مهمانی‌های رسمی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 87 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/1c030bea24494b13298366c544d0e976.jpg" alt="لباس سرهم مدل مدرن" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل مدرن</h3>
+                        <p>لباس سرهم با طراحی مدرن و خطوط هندسی خاص، مناسب برای سلیقه‌های امروزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 88 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/002.jpg" alt="لباس سرهم مدل پرنسسی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل پرنسسی</h3>
+                        <p>لباس سرهم با دامن پفی و تزیینات ظریف، مناسب برای مهمانی‌های مجلل.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 89 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/2b06a1a491410001a9f5e182c4331409.jpg" alt="لباس سرهم مدل زمستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل زمستانی</h3>
+                        <p>لباس سرهم با پارچه‌های گرم و تزیینات زمستانی، مناسب برای فصل سرما.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 90 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/2ca49ecbeb572d60bd1ce291829d9d0a.jpg" alt="لباس سرهم مدل ساحلی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل ساحلی</h3>
+                        <p>لباس سرهم سبک و راحت با طراحی مناسب برای مهمانی‌های ساحلی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 91 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/5a9bb0bdbd7e77f82e78eb8698668f77.jpg" alt="لباس سرهم مدل بهاری" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل بهاری</h3>
+                        <p>لباس سرهم با رنگ‌های ملایم و طراحی مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 92 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/7e1cabddfd7efd052cbcf66e1c4491cc.jpg" alt="لباس سرهم مدل اروپایی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل اروپایی</h3>
+                        <p>لباس سرهم با طراحی اروپایی و پارچه‌های لوکس.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 93 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/8d6702bb399a51e00b773c1f4f097b26.jpg" alt="لباس سرهم مدل پاییزی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل پاییزی</h3>
+                        <p>لباس سرهم با رنگ‌های پاییزی و طراحی خاص فصل.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 94 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/13f2ac85893f836c8fd8bccdb18782e1.jpg" alt="لباس سرهم مدل بلند" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل بلند</h3>
+                        <p>لباس سرهم با دنباله بلند و تزیینات زمستانی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 95 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/53e359a79bb34c35bae06c93e784da35.jpg" alt="لباس سرهم مدل گلدار" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل گلدار</h3>
+                        <p>لباس سرهم با طرح گل و تزیینات ظریف بهاری.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 96 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/784d2045c8d5c8030ddb4c3e4383e351.jpg" alt="لباس سرهم مدل ساده" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل ساده</h3>
+                        <p>لباس سرهم ساده و شیک با طراحی مینیمال.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 97 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/2640e600e88e2d88e5a22f6cc2b212b2.jpg" alt="لباس سرهم مدل مخمل" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل مخمل</h3>
+                        <p>لباس سرهم با پارچه مخمل و تزیینات پاییزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 98 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/53306c8b2c4d7cfeadbb96e9482a2900.jpg" alt="لباس سرهم مدل زمستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل زمستانی ویژه</h3>
+                        <p>لباس سرهم با طراحی خاص و مناسب فصل زمستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 99 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/551264a528b3a6a30cbb7ca62bca4727.jpg" alt="لباس سرهم مدل رمانتیک" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل رمانتیک</h3>
+                        <p>لباس سرهم با طراحی رمانتیک و تزیینات ظریف.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 100 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/512934171e5ea577aa2fa10bebbb6888.jpg" alt="لباس سرهم مدل تابستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل تابستانی</h3>
+                        <p>لباس سرهم سبک و خنک با طراحی مناسب تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 101 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/694993070474de58541f8e2918ca16ec.jpg" alt="لباس سرهم مدل پاییزی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل پاییزی ویژه</h3>
+                        <p>لباس سرهم با رنگ‌های گرم پاییزی و طراحی خاص.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 102 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/a38b97cb48d8fd9759650a2dd533ee70.jpg" alt="لباس سرهم مدل زمستانی لوکس" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل زمستانی لوکس</h3>
+                        <p>لباس سرهم با پارچه‌های گرم و تزیینات لوکس زمستانی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 103 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/b44b86ac4a7aa788b13f5063e5283adf.jpg" alt="لباس سرهم مدل بهاری ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل بهاری ویژه</h3>
+                        <p>لباس سرهم با طراحی خاص و مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 104 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/b53102ce9bba1b45fc851b2007673cdb.jpg" alt="لباس سرهم مدل کلاسیک ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل کلاسیک ویژه</h3>
+                        <p>لباس سرهم با طراحی کلاسیک و پارچه‌های باکیفیت، مناسب برای مهمانی‌های رسمی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 105 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/c0819aee95f3cf9f08597a0ba103d30c.jpg" alt="لباس سرهم مدل مدرن ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل مدرن ویژه</h3>
+                        <p>لباس سرهم با طراحی مدرن و خطوط هندسی خاص، مناسب برای سلیقه‌های امروزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 106 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/e5d48223479e9f02395d653ccaba0d2f.jpg" alt="لباس سرهم مدل تابستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل تابستانی ویژه</h3>
+                        <p>لباس سرهم سبک و خنک با طراحی مناسب تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 107 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/f1cb25c8cc25c11740aaa600a254122d.jpg" alt="لباس سرهم مدل پاییزی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل پاییزی ویژه</h3>
+                        <p>لباس سرهم با رنگ‌های گرم پاییزی و طراحی خاص.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 108 -->
+                <div class="portfolio-item" data-type="one-piece">
+                    <img src="assets/images/سرهم/ropa_mezon__20240627_p_3399569233900896402_1_3399569233900896402.webp" alt="لباس سرهم مدل زمستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>لباس سرهم مدل زمستانی ویژه</h3>
+                        <p>لباس سرهم با طراحی خاص و مناسب فصل زمستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">سرهم</span>
+                            <span class="portfolio-tag">مهمانی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کت و دامن -->
+                <!-- کارت 109 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/001.jpg" alt="کت و دامن مدل کلاسیک" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل کلاسیک</h3>
+                        <p>کت و دامن با طراحی کلاسیک و پارچه‌های باکیفیت، مناسب برای مهمانی‌های رسمی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 110 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/6bef26e79e117bcc3c590968280d21b7.jpg" alt="کت و دامن مدل مدرن" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل مدرن</h3>
+                        <p>کت و دامن با طراحی مدرن و خطوط هندسی خاص، مناسب برای سلیقه‌های امروزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 111 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/9e5e2937f2a5a9be18059c0d5b58f611.jpg" alt="کت و دامن مدل زمستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل زمستانی</h3>
+                        <p>کت و دامن با پارچه‌های گرم و تزیینات زمستانی، مناسب برای فصل سرما.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 112 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/48cae3a0323ee44458db0a59177abc3c.jpg" alt="کت و دامن مدل بهاری" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل بهاری</h3>
+                        <p>کت و دامن با رنگ‌های ملایم و طراحی مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 113 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/62c812bb652f82b72247b9ec6bcb0c53.jpg" alt="کت و دامن مدل اروپایی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل اروپایی</h3>
+                        <p>کت و دامن با طراحی اروپایی و پارچه‌های لوکس.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 114 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/66f6e1bdb57646f00a6bd9aea083695a.jpg" alt="کت و دامن مدل پاییزی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل پاییزی</h3>
+                        <p>کت و دامن با رنگ‌های پاییزی و طراحی خاص فصل.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 115 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/79f8e8fe16e16f31a8e6c821e722501a.jpg" alt="کت و دامن مدل گلدار" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل گلدار</h3>
+                        <p>کت و دامن با طرح گل و تزیینات ظریف بهاری.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 116 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/44517b4ce64e385b5900ef498cc5c121.jpg" alt="کت و دامن مدل ساده" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل ساده</h3>
+                        <p>کت و دامن ساده و شیک با طراحی مینیمال.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">اداری</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 117 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/77112eb65dc943016f307b8f2df83ada.jpg" alt="کت و دامن مدل مخمل" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل مخمل</h3>
+                        <p>کت و دامن با پارچه مخمل و تزیینات پاییزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 118 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/a7adf0f925cef7237a8102139fcc1777.jpg" alt="کت و دامن مدل زمستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل زمستانی ویژه</h3>
+                        <p>کت و دامن با طراحی خاص و مناسب فصل زمستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 119 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/b1c0addbe3225ad9851e83134e878e0d.jpg" alt="کت و دامن مدل رمانتیک" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل رمانتیک</h3>
+                        <p>کت و دامن با طراحی رمانتیک و تزیینات ظریف.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 120 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/feab46f287145e15fee710b267880379.jpg" alt="کت و دامن مدل تابستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل تابستانی</h3>
+                        <p>کت و دامن سبک و خنک با طراحی مناسب تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 121 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/lebas___ir_20181010_p_1886915572559044532_1_1886915572559044532.jpg" alt="کت و دامن مدل پاییزی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل پاییزی ویژه</h3>
+                        <p>کت و دامن با رنگ‌های گرم پاییزی و طراحی خاص.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 122 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/ropa_mezon__20231018_p_3216407542850719948_1_3216407538891439635.webp" alt="کت و دامن مدل زمستانی لوکس" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل زمستانی لوکس</h3>
+                        <p>کت و دامن با پارچه‌های گرم و تزیینات لوکس زمستانی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 123 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/ropa_mezon__20231122_p_3241752126027052276_1_3241752126027052276.webp" alt="کت و دامن مدل بهاری ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل بهاری ویژه</h3>
+                        <p>کت و دامن با طراحی خاص و مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 124 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/ropa_mezon__20231214_p_3257674820861888046_1_3257674820861888046.webp" alt="کت و دامن مدل کلاسیک ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل کلاسیک ویژه</h3>
+                        <p>کت و دامن با طراحی کلاسیک و پارچه‌های باکیفیت، مناسب برای مهمانی‌های رسمی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 125 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/ropa_mezon__20231218_p_3260372774660720639_1_3260372770567021874.webp" alt="کت و دامن مدل مدرن ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل مدرن ویژه</h3>
+                        <p>کت و دامن با طراحی مدرن و خطوط هندسی خاص، مناسب برای سلیقه‌های امروزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 126 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/ropa_mezon__20231223_p_3263983871119828772_1_3263983871119828772.webp" alt="کت و دامن مدل تابستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل تابستانی ویژه</h3>
+                        <p>کت و دامن سبک و خنک با طراحی مناسب تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 127 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/ropa_mezon__20240529_p_3378431483637586006_1_3378431483637586006.webp" alt="کت و دامن مدل پاییزی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل پاییزی ویژه</h3>
+                        <p>کت و دامن با رنگ‌های گرم پاییزی و طراحی خاص.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 128 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/ropa_mezon__20241117_p_3503367369707810325_1_3503367355497457378.webp" alt="کت و دامن مدل زمستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل زمستانی ویژه</h3>
+                        <p>کت و دامن با طراحی خاص و مناسب فصل زمستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 129 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/ropa_mezon__20241214_p_3522984561923418373_1_3522984549592262970.webp" alt="کت و دامن مدل بهاری ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل بهاری ویژه</h3>
+                        <p>کت و دامن با طراحی خاص و مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 130 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/ropa_mezon__20241226_p_3531714883284432766_1_3531714868495503988.webp" alt="کت و دامن مدل کلاسیک ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل کلاسیک ویژه</h3>
+                        <p>کت و دامن با طراحی کلاسیک و پارچه‌های باکیفیت، مناسب برای مهمانی‌های رسمی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 131 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/ropa_mezon__20250219_p_3571575961645749887_1_3571575952250583882.webp" alt="کت و دامن مدل مدرن ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل مدرن ویژه</h3>
+                        <p>کت و دامن با طراحی مدرن و خطوط هندسی خاص، مناسب برای سلیقه‌های امروزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 132 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/ropa_mezon__20250317_p_3590399176239881135_1_3590399160343333322.webp" alt="کت و دامن مدل تابستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل تابستانی ویژه</h3>
+                        <p>کت و دامن سبک و خنک با طراحی مناسب تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 133 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/ropa_mezon__20250319_p_3591921571781965148_1_3591921560574816530.webp" alt="کت و دامن مدل پاییزی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل پاییزی ویژه</h3>
+                        <p>کت و دامن با رنگ‌های گرم پاییزی و طراحی خاص.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 134 -->
+                <div class="portfolio-item" data-type="coat-skirt">
+                    <img src="assets/images/کت%20و%20دامن/ropa_mezon__20250803_p_3691140449317295837_1_3691140434981239135.webp" alt="کت و دامن مدل زمستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و دامن مدل زمستانی ویژه</h3>
+                        <p>کت و دامن با طراحی خاص و مناسب فصل زمستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و دامن</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کت و شلوار زنانه -->
+                <!-- کارت 135 -->
+                <div class="portfolio-item" data-type="coat-pants">
+                    <img src="assets/images/کت%20وشلوار/0cbc2627e52ae807ff1aae85f819fd1e.jpg" alt="کت و شلوار زنانه مدل کلاسیک" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و شلوار زنانه مدل کلاسیک</h3>
+                        <p>کت و شلوار زنانه با طراحی کلاسیک و پارچه‌های باکیفیت، مناسب برای مهمانی‌های رسمی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و شلوار</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 136 -->
+                <div class="portfolio-item" data-type="coat-pants">
+                    <img src="assets/images/کت%20وشلوار/001.jpg" alt="کت و شلوار زنانه مدل مدرن" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و شلوار زنانه مدل مدرن</h3>
+                        <p>کت و شلوار زنانه با طراحی مدرن و خطوط هندسی خاص، مناسب برای سلیقه‌های امروزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و شلوار</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 137 -->
+                <div class="portfolio-item" data-type="coat-pants">
+                    <img src="assets/images/کت%20وشلوار/1e7b75c80f144b73df98e756a68b97e8.jpg" alt="کت و شلوار زنانه مدل زمستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و شلوار زنانه مدل زمستانی</h3>
+                        <p>کت و شلوار زنانه با پارچه‌های گرم و تزیینات زمستانی، مناسب برای فصل سرما.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و شلوار</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 138 -->
+                <div class="portfolio-item" data-type="coat-pants">
+                    <img src="assets/images/کت%20وشلوار/03bf7de7ca4c5d309348cafc2de73979.jpg" alt="کت و شلوار زنانه مدل بهاری" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و شلوار زنانه مدل بهاری</h3>
+                        <p>کت و شلوار زنانه با رنگ‌های ملایم و طراحی مناسب فصل بهار.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و شلوار</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 139 -->
+                <div class="portfolio-item" data-type="coat-pants">
+                    <img src="assets/images/کت%20وشلوار/04ab0bab7b76b97015edf2c5b6f8445b.jpg" alt="کت و شلوار زنانه مدل اروپایی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و شلوار زنانه مدل اروپایی</h3>
+                        <p>کت و شلوار زنانه با طراحی اروپایی و پارچه‌های لوکس.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و شلوار</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 140 -->
+                <div class="portfolio-item" data-type="coat-pants">
+                    <img src="assets/images/کت%20وشلوار/9ee3331962d6ae676c23d338aff46bb6.jpg" alt="کت و شلوار زنانه مدل پاییزی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و شلوار زنانه مدل پاییزی</h3>
+                        <p>کت و شلوار زنانه با رنگ‌های پاییزی و طراحی خاص فصل.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و شلوار</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 141 -->
+                <div class="portfolio-item" data-type="coat-pants">
+                    <img src="assets/images/کت%20وشلوار/28ab14ef6fdd5eca1da2bd2d555a2df1.jpg" alt="کت و شلوار زنانه مدل گلدار" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و شلوار زنانه مدل گلدار</h3>
+                        <p>کت و شلوار زنانه با طرح گل و تزیینات ظریف بهاری.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و شلوار</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 142 -->
+                <div class="portfolio-item" data-type="coat-pants">
+                    <img src="assets/images/کت%20وشلوار/104a6578a7ce97b1e0e40baa32d6ba11.jpg" alt="کت و شلوار زنانه مدل ساده" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و شلوار زنانه مدل ساده</h3>
+                        <p>کت و شلوار زنانه ساده و شیک با طراحی مینیمال.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و شلوار</span>
+                            <span class="portfolio-tag">اداری</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 143 -->
+                <div class="portfolio-item" data-type="coat-pants">
+                    <img src="assets/images/کت%20وشلوار/a7b5c079366b781c11008ce02391538e.jpg" alt="کت و شلوار زنانه مدل مخمل" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و شلوار زنانه مدل مخمل</h3>
+                        <p>کت و شلوار زنانه با پارچه مخمل و تزیینات پاییزی.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و شلوار</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">پاییزی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 144 -->
+                <div class="portfolio-item" data-type="coat-pants">
+                    <img src="assets/images/کت%20وشلوار/anna__ziya_20250203_p_3559839758542126463_1_3559839744642186619.jpg" alt="کت و شلوار زنانه مدل زمستانی ویژه" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و شلوار زنانه مدل زمستانی ویژه</h3>
+                        <p>کت و شلوار زنانه با طراحی خاص و مناسب فصل زمستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و شلوار</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">زمستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 145 -->
+                <div class="portfolio-item" data-type="coat-pants">
+                    <img src="assets/images/کت%20وشلوار/ca6ed2468f615004913f03394e9ee153.jpg" alt="کت و شلوار زنانه مدل رمانتیک" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و شلوار زنانه مدل رمانتیک</h3>
+                        <p>کت و شلوار زنانه با طراحی رمانتیک و تزیینات ظریف.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و شلوار</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">بهاری</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 146 -->
+                <div class="portfolio-item" data-type="coat-pants">
+                    <img src="assets/images/کت%20وشلوار/mezone_sevdaa_20250217_p_3570151418115656498_1_3570151406816322867.jpg" alt="کت و شلوار زنانه مدل تابستانی" class="portfolio-image">
+                    <div class="portfolio-content">
+                        <h3>کت و شلوار زنانه مدل تابستانی</h3>
+                        <p>کت و شلوار زنانه سبک و خنک با طراحی مناسب تابستان.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">کت و شلوار</span>
+                            <span class="portfolio-tag">رسمی</span>
+                            <span class="portfolio-tag">تابستانی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- کارت 147 -->
+<div class="portfolio-item" data-type="coat-pants">
+    <img src="assets/images/کت%20وشلوار/pooshak_sayra_20250712_p_3675162647251629904_1_3675162634332981664.jpg" alt="کت و شلوار زنانه مدل پاییزی ویژه" class="portfolio-image">
+    <div class="portfolio-content">
+        <h3>کت و شلوار زنانه مدل پاییزی ویژه</h3>
+        <p>کت و شلوار زنانه با رنگ‌های گرم پاییزی و طراحی خاص.</p>
+        <div class="portfolio-tags">
+            <span class="portfolio-tag">کت و شلوار</span>
+            <span class="portfolio-tag">رسمی</span>
+            <span class="portfolio-tag">پاییزی</span>
+        </div>
+    </div>
+</div>
+
+<!-- کارت 148 -->
+<div class="portfolio-item" data-type="coat-pants">
+    <img src="assets/images/کت%20وشلوار/ropa_mezon__20210105_p_2480110323434467070_1_2480110323434467070.jpg" alt="کت و شلوار زنانه مدل زمستانی لوکس" class="portfolio-image">
+    <div class="portfolio-content">
+        <h3>کت و شلوار زنانه مدل زمستانی لوکس</h3>
+        <p>کت و شلوار زنانه با پارچه‌های گرم و تزیینات لوکس زمستانی.</p>
+        <div class="portfolio-tags">
+            <span class="portfolio-tag">کت و شلوار</span>
+            <span class="portfolio-tag">رسمی</span>
+            <span class="portfolio-tag">زمستانی</span>
+        </div>
+    </div>
+</div>
+
+<!-- کارت 149 -->
+<div class="portfolio-item" data-type="coat-pants">
+    <img src="assets/images/کت%20وشلوار/ropa_mezon__20210221_p_2514200219929640026_1_2514200219929640026.jpg" alt="کت و شلوار زنانه مدل بهاری ویژه" class="portfolio-image">
+    <div class="portfolio-content">
+        <h3>کت و شلوار زنانه مدل بهاری ویژه</h3>
+        <p>کت و شلوار زنانه با طراحی خاص و مناسب فصل بهار.</p>
+        <div class="portfolio-tags">
+            <span class="portfolio-tag">کت و شلوار</span>
+            <span class="portfolio-tag">رسمی</span>
+            <span class="portfolio-tag">بهاری</span>
+        </div>
+    </div>
+</div>
+
+<!-- کارت 150 -->
+<div class="portfolio-item" data-type="coat-pants">
+    <img src="assets/images/کت%20وشلوار/saral_mezon_manto_20250201_p_3558408334363177742_1_3558408318232013111.webp" alt="کت و شلوار زنانه مدل کلاسیک ویژه" class="portfolio-image">
+    <div class="portfolio-content">
+        <h3>کت و شلوار زنانه مدل کلاسیک ویژه</h3>
+        <p>کت و شلوار زنانه با طراحی کلاسیک و پارچه‌های باکیفیت، مناسب برای مهمانی‌های رسمی.</p>
+        <div class="portfolio-tags">
+            <span class="portfolio-tag">کت و شلوار</span>
+            <span class="portfolio-tag">رسمی</span>
+            <span class="portfolio-tag">زمستانی</span>
+        </div>
+    </div>
+</div>
+
+<!-- کارت 151 -->
+<div class="portfolio-item" data-type="coat-pants">
+    <img src="assets/images/کت%20وشلوار/zhest.modee_20250630_p_3666473886359713084_1_3666473880831654102.webp" alt="کت و شلوار زنانه مدل مدرن ویژه" class="portfolio-image">
+    <div class="portfolio-content">
+        <h3>کت و شلوار زنانه مدل مدرن ویژه</h3>
+        <p>کت و شلوار زنانه با طراحی مدرن و خطوط هندسی خاص، مناسب برای سلیقه‌های امروزی.</p>
+        <div class="portfolio-tags">
+            <span class="portfolio-tag">کت و شلوار</span>
+            <span class="portfolio-tag">رسمی</span>
+            <span class="portfolio-tag">بهاری</span>
+        </div>
+    </div>
+</div>
+
+
+    <!-- گالری نمونه‌کارها -->
+            <section class="portfolio-grid" id="portfolioGrid">
+                <!-- آیتم‌های نمونه کار بدون تغییر باقی می‌مانند -->
+                <!-- ... (همان آیتم‌های قبلی) ... -->
+                
+               
+    <!-- مودال نمایش جزئیات محصول -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title" id="modalProductTitle">عنوان محصول</h3>
+                <button class="close-modal" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img src="" alt="تصویر محصول" class="modal-image" id="modalProductImage">
+                </div>
+                <div class="modal-details">
+                    <div class="modal-description" id="modalProductDescription">
+                        توضیحات محصول
+                    </div>
+                    <div class="modal-tags" id="modalProductTags">
+                        <!-- تگ‌ها اینجا نمایش داده می‌شوند -->
+                    </div>
+                    <div class="modal-actions">
+                        <div class="action-buttons">
+                            <a href="https://t.me/M_laleh" class="telegram-btn" id="telegramBtn" target="_blank">
+                                <i class="fab fa-telegram"></i>
+                                مشاوره در تلگرام
+                            </a>
+                            <a href="tel:+989147745606" class="phone-btn">
+                                <i class="fas fa-phone"></i>
+                                تماس تلفنی
+                            </a>
+                        </div>
+                        <div class="info-text">
+                            <p>برای دریافت اطلاعات بیشتر، مشاوره و قیمت‌گذاری، از طریق تلگرام یا تماس تلفنی با ما در ارتباط باشید.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // داده‌های نمونه‌کارها
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+        const typeFilter = document.getElementById('typeFilter');
+        const searchInput = document.getElementById('searchInput');
+        const searchBtn = document.getElementById('searchBtn');
+        const resetFiltersBtn = document.getElementById('resetFilters');
+        const portfolioGrid = document.getElementById('portfolioGrid');
+        const noResults = document.getElementById('noResults');
+        
+        // المنت‌های مودال
+        const productModal = document.getElementById('productModal');
+        const modalProductTitle = document.getElementById('modalProductTitle');
+        const modalProductImage = document.getElementById('modalProductImage');
+        const modalProductDescription = document.getElementById('modalProductDescription');
+        const modalProductTags = document.getElementById('modalProductTags');
+        const telegramBtn = document.getElementById('telegramBtn');
+        const closeModal = document.getElementById('closeModal');
+        
+        // شماره تلفن و اطلاعات کسب و کار
+        const businessPhone = '+989123456789';
+        const businessTelegram = 'https://t.me/your_telegram';
+        const websiteUrl = 'https://your-website.com';
+        
+        // فیلتر کردن نمونه‌کارها
+        function filterPortfolio() {
+            const selectedType = typeFilter.value;
+            const searchText = searchInput.value.toLowerCase();
+            let visibleItems = 0;
+            
+            portfolioItems.forEach(item => {
+                const itemType = item.getAttribute('data-type');
+                const itemTitle = item.querySelector('h3').textContent.toLowerCase();
+                const itemDescription = item.querySelector('p').textContent.toLowerCase();
+                const itemTags = Array.from(item.querySelectorAll('.portfolio-tag')).map(tag => tag.textContent.toLowerCase());
+                
+                const matchesType = selectedType === 'all' || itemType === selectedType;
+                const matchesSearch = searchText === '' || 
+                    itemTitle.includes(searchText) || 
+                    itemDescription.includes(searchText) || 
+                    itemTags.some(tag => tag.includes(searchText));
+                
+                if (matchesType && matchesSearch) {
+                    item.style.display = 'block';
+                    visibleItems++;
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+            
+            // نمایش پیام عدم وجود نتیجه
+            if (visibleItems === 0) {
+                noResults.style.display = 'block';
+            } else {
+                noResults.style.display = 'none';
+            }
+        }
+        
+        // باز کردن مودال با جزئیات محصول
+        function openProductModal(item) {
+            const title = item.querySelector('h3').textContent;
+            const imageSrc = item.querySelector('img').src;
+            const description = item.querySelector('p').textContent;
+            const tags = Array.from(item.querySelectorAll('.portfolio-tag')).map(tag => tag.textContent);
+            
+            // پر کردن اطلاعات در مودال
+            modalProductTitle.textContent = title;
+            modalProductImage.src = imageSrc;
+            modalProductImage.alt = title;
+            modalProductDescription.textContent = description;
+            
+            // پاک کردن و اضافه کردن تگ‌ها
+            modalProductTags.innerHTML = '';
+            tags.forEach(tag => {
+                const tagElement = document.createElement('span');
+                tagElement.classList.add('modal-tag');
+                tagElement.textContent = tag;
+                modalProductTags.appendChild(tagElement);
+            });
+            
+            // ایجاد پیام برای ارسال به تلگرام
+            const message = `سلام، من به ${title} علاقه‌مند شدم. لطفاً راهنمایی کنید.`;
+            const encodedMessage = encodeURIComponent(message);
+            
+            // تنظیم لینک تلگرام
+            telegramBtn.href = `${businessTelegram}?text=${encodedMessage}`;
+            
+            // نمایش مودال
+            productModal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+        
+        // بستن مودال
+        function closeProductModal() {
+            productModal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        
+        // رویدادهای فیلتر
+        typeFilter.addEventListener('change', filterPortfolio);
+        searchInput.addEventListener('input', filterPortfolio);
+        searchBtn.addEventListener('click', filterPortfolio);
+        resetFiltersBtn.addEventListener('click', () => {
+            typeFilter.value = 'all';
+            searchInput.value = '';
+            filterPortfolio();
+        });
+        
+        // رویدادهای مودال
+        portfolioItems.forEach(item => {
+            item.addEventListener('click', () => {
+                openProductModal(item);
+            });
+        });
+        
+        closeModal.addEventListener('click', closeProductModal);
+        
+        // بستن مودال با کلیک خارج از آن
+        window.addEventListener('click', (event) => {
+            if (event.target === productModal) {
+                closeProductModal();
+            }
+        });
+        
+        // بستن مودال با کلید ESC
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                closeProductModal();
+            }
+        });
+        
+        // منوی موبایل
+        const hamburger = document.querySelector('.hamburger');
+        const mainNav = document.querySelector('.main-nav');
+        
+        hamburger.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+        
+        // فیلتر کردن در ابتدای بارگذاری صفحه
+        filterPortfolio();
+    </script>
+</body>
+</html>

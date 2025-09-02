@@ -1,0 +1,62 @@
+-- ایجاد دیتابیس
+CREATE DATABASE IF NOT EXISTS ropamezon_db CHARACTER SET utf8mb4 COLLATE utf8mb4_persian_ci;
+
+-- استفاده از دیتابیس
+USE ropamezon_db;
+
+-- جدول نظرات
+CREATE TABLE IF NOT EXISTS testimonials (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    service VARCHAR(100) NOT NULL,
+    rating INT NOT NULL,
+    message TEXT NOT NULL,
+    date DATETIME NOT NULL,
+    status ENUM('pending', 'approved', 'rejected') DEFAULT 'pending',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- جدول تماس‌ها
+CREATE TABLE IF NOT EXISTS contacts (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    phone VARCHAR(20),
+    subject VARCHAR(200) NOT NULL,
+    message TEXT NOT NULL,
+    date DATETIME NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- جدول کاربران برای بخش مدیریت
+CREATE TABLE IF NOT EXISTS users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    full_name VARCHAR(100) NOT NULL,
+    role ENUM('admin', 'editor') DEFAULT 'editor',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- درج کاربر پیش‌فرض (رمز عبور: admin123)
+INSERT INTO users (username, password, email, full_name, role) 
+VALUES ('admin', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin@ropamezon.com', 'مدیر سیستم', 'admin');
+
+-- جدول محصولات/خدمات
+CREATE TABLE IF NOT EXISTS services (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(100) NOT NULL,
+    description TEXT,
+    image_url VARCHAR(255),
+    category VARCHAR(50),
+    price_range VARCHAR(50),
+    featured BOOLEAN DEFAULT FALSE,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- درج داده‌های نمونه برای خدمات
+INSERT INTO services (title, description, image_url, category, price_range, featured) VALUES
+('لباس عروس', 'طراحی و دوخت سفارسی لباس عروس با پارچه‌های لوکس و دوخت بی‌نقص', 'assets/images/wedding/wedding_001.jpg', 'wedding', 'از 5,000,000 تومان', TRUE),
+('لباس شب', 'طراحی خاص برای مجالس و مهمانی‌های شبانه با پارچه‌های لوکس', 'assets/images/لباس%20شب/shab_001.jpg', 'evening', 'از 3,000,000 تومان', TRUE),
+('لباس نامزدی و عقد', 'طراحی مدرن و شیک برای مراسم نامزدی با پارچه‌های باکیفیت', 'assets/images/لباس%20نامزدی%20و%20عقد/لباس%20عقد%20(5).jpg', 'engagement', 'از 2,500,000 تومان', TRUE);
